@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large datasets (keep out of Git)
+data/raw/
+data/processed/
+data/staging/
+data/analytics/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/

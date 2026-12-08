@@ -1,0 +1,71 @@
+﻿snapshot,check,value
+KyotoBus_static_20261028_110904.zip,routes.route_id duplicate groups,0
+KyotoBus_static_20261028_110904.zip,trips.trip_id duplicate groups,0
+KyotoBus_static_20261028_110904.zip,stops.stop_id duplicate groups,0
+KyotoBus_static_20261028_110904.zip,stop_times trip_id+stop_sequence duplicate groups,0
+KyotoBus_static_20261028_110904.zip,trips.route_id missing in routes,0
+KyotoBus_static_20261028_110904.zip,stop_times.trip_id missing in trips,0
+KyotoBus_static_20261028_110904.zip,stop_times.stop_id missing in stops,0
+KyotoBus_static_20261031_002324.zip,routes.route_id duplicate groups,0
+KyotoBus_static_20261031_002324.zip,trips.trip_id duplicate groups,0
+KyotoBus_static_20261031_002324.zip,stops.stop_id duplicate groups,0
+KyotoBus_static_20261031_002324.zip,stop_times trip_id+stop_sequence duplicate groups,0
+KyotoBus_static_20261031_002324.zip,trips.route_id missing in routes,0
+KyotoBus_static_20261031_002324.zip,stop_times.trip_id missing in trips,0
+KyotoBus_static_20261031_002324.zip,stop_times.stop_id missing in stops,0
+KyotoBus_static_20261102_002323.zip,routes.route_id duplicate groups,0
+KyotoBus_static_20261102_002323.zip,trips.trip_id duplicate groups,0
+KyotoBus_static_20261102_002323.zip,stops.stop_id duplicate groups,0
+KyotoBus_static_20261102_002323.zip,stop_times trip_id+stop_sequence duplicate groups,0
+KyotoBus_static_20261102_002323.zip,trips.route_id missing in routes,0
+KyotoBus_static_20261102_002323.zip,stop_times.trip_id missing in trips,0
+KyotoBus_static_20261102_002323.zip,stop_times.stop_id missing in stops,0
+KyotoBus_static_20261107_002324.zip,routes.route_id duplicate groups,0
+KyotoBus_static_20261107_002324.zip,trips.trip_id duplicate groups,0
+KyotoBus_static_20261107_002324.zip,stops.stop_id duplicate groups,0
+KyotoBus_static_20261107_002324.zip,stop_times trip_id+stop_sequence duplicate groups,0
+KyotoBus_static_20261107_002324.zip,trips.route_id missing in routes,0
+KyotoBus_static_20261107_002324.zip,stop_times.trip_id missing in trips,0
+KyotoBus_static_20261107_002324.zip,stop_times.stop_id missing in stops,0
+KyotoBus_static_20261109_002324.zip,routes.route_id duplicate groups,0
+KyotoBus_static_20261109_002324.zip,trips.trip_id duplicate groups,0
+KyotoBus_static_20261109_002324.zip,stops.stop_id duplicate groups,0
+KyotoBus_static_20261109_002324.zip,stop_times trip_id+stop_sequence duplicate groups,0
+KyotoBus_static_20261109_002324.zip,trips.route_id missing in routes,0
+KyotoBus_static_20261109_002324.zip,stop_times.trip_id missing in trips,0
+KyotoBus_static_20261109_002324.zip,stop_times.stop_id missing in stops,0
+KyotoBus_static_20261114_002324.zip,routes.route_id duplicate groups,0
+KyotoBus_static_20261114_002324.zip,trips.trip_id duplicate groups,0
+KyotoBus_static_20261114_002324.zip,stops.stop_id duplicate groups,0
+KyotoBus_static_20261114_002324.zip,stop_times trip_id+stop_sequence duplicate groups,0
+KyotoBus_static_20261114_002324.zip,trips.route_id missing in routes,0
+KyotoBus_static_20261114_002324.zip,stop_times.trip_id missing in trips,0
+KyotoBus_static_20261114_002324.zip,stop_times.stop_id missing in stops,0
+KyotoBus_static_20261121_002325.zip,routes.route_id duplicate groups,0
+KyotoBus_static_20261121_002325.zip,trips.trip_id duplicate groups,0
+KyotoBus_static_20261121_002325.zip,stops.stop_id duplicate groups,0
+KyotoBus_static_20261121_002325.zip,stop_times trip_id+stop_sequence duplicate groups,0
+KyotoBus_static_20261121_002325.zip,trips.route_id missing in routes,0
+KyotoBus_static_20261121_002325.zip,stop_times.trip_id missing in trips,0
+KyotoBus_static_20261121_002325.zip,stop_times.stop_id missing in stops,0
+KyotoBus_static_20261125_002324.zip,routes.route_id duplicate groups,0
+KyotoBus_static_20261125_002324.zip,trips.trip_id duplicate groups,0
+KyotoBus_static_20261125_002324.zip,stops.stop_id duplicate groups,0
+KyotoBus_static_20261125_002324.zip,stop_times trip_id+stop_sequence duplicate groups,0
+KyotoBus_static_20261125_002324.zip,trips.route_id missing in routes,0
+KyotoBus_static_20261125_002324.zip,stop_times.trip_id missing in trips,0
+KyotoBus_static_20261125_002324.zip,stop_times.stop_id missing in stops,0
+KyotoBus_static_20261130_002326.zip,routes.route_id duplicate groups,0
+KyotoBus_static_20261130_002326.zip,trips.trip_id duplicate groups,0
+KyotoBus_static_20261130_002326.zip,stops.stop_id duplicate groups,0
+KyotoBus_static_20261130_002326.zip,stop_times trip_id+stop_sequence duplicate groups,0
+KyotoBus_static_20261130_002326.zip,trips.route_id missing in routes,0
+KyotoBus_static_20261130_002326.zip,stop_times.trip_id missing in trips,0
+KyotoBus_static_20261130_002326.zip,stop_times.stop_id missing in stops,0
+KyotoBus_static_20261201_002324.zip,routes.route_id duplicate groups,0
+KyotoBus_static_20261201_002324.zip,trips.trip_id duplicate groups,0
+KyotoBus_static_20261201_002324.zip,stops.stop_id duplicate groups,0
+KyotoBus_static_20261201_002324.zip,stop_times trip_id+stop_sequence duplicate groups,0
+KyotoBus_static_20261201_002324.zip,trips.route_id missing in routes,0
+KyotoBus_static_20261201_002324.zip,stop_times.trip_id missing in trips,0
+KyotoBus_static_20261201_002324.zip,stop_times.stop_id missing in stops,0

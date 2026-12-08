@@ -1,0 +1,1585 @@
+﻿dataset,date,column,data_type,rows,null_count,null_rate
+trip_updates,2026-10-28,file_date,string,439247,0,0.0
+trip_updates,2026-10-28,feed_timestamp,"timestamp[ns, tz=+09:00]",439247,0,0.0
+trip_updates,2026-10-28,file_name,string,439247,0,0.0
+trip_updates,2026-10-28,trip_id,string,439247,0,0.0
+trip_updates,2026-10-28,route_id,string,439247,0,0.0
+trip_updates,2026-10-28,direction_id,int64,439247,0,0.0
+trip_updates,2026-10-28,start_time,string,439247,0,0.0
+trip_updates,2026-10-28,start_date,string,439247,0,0.0
+trip_updates,2026-10-28,schedule_relationship,int64,439247,0,0.0
+trip_updates,2026-10-28,vehicle_id,string,439247,0,0.0
+trip_updates,2026-10-28,vehicle_label,null,439247,439247,1.0
+trip_updates,2026-10-28,license_plate,null,439247,439247,1.0
+trip_updates,2026-10-28,timestamp,"timestamp[ns, tz=+09:00]",439247,0,0.0
+trip_updates,2026-10-28,stop_sequence,int64,439247,0,0.0
+trip_updates,2026-10-28,stop_id,string,439247,0,0.0
+trip_updates,2026-10-28,arrival_delay,null,439247,439247,1.0
+trip_updates,2026-10-28,arrival_time,timestamp[ns],439247,439247,1.0
+trip_updates,2026-10-28,arrival_uncertainty,null,439247,439247,1.0
+trip_updates,2026-10-28,departure_delay,double,439247,2079,0.004733
+trip_updates,2026-10-28,departure_time,"timestamp[ns, tz=+09:00]",439247,24,5.5e-05
+trip_updates,2026-10-28,departure_uncertainty,double,439247,2079,0.004733
+trip_updates,2026-10-28,schedule_relationship_stop,int64,439247,0,0.0
+trip_updates,2026-10-29,file_date,string,464815,0,0.0
+trip_updates,2026-10-29,feed_timestamp,"timestamp[ns, tz=+09:00]",464815,0,0.0
+trip_updates,2026-10-29,file_name,string,464815,0,0.0
+trip_updates,2026-10-29,trip_id,string,464815,0,0.0
+trip_updates,2026-10-29,route_id,string,464815,0,0.0
+trip_updates,2026-10-29,direction_id,int64,464815,0,0.0
+trip_updates,2026-10-29,start_time,string,464815,0,0.0
+trip_updates,2026-10-29,start_date,string,464815,0,0.0
+trip_updates,2026-10-29,schedule_relationship,int64,464815,0,0.0
+trip_updates,2026-10-29,vehicle_id,string,464815,0,0.0
+trip_updates,2026-10-29,vehicle_label,null,464815,464815,1.0
+trip_updates,2026-10-29,license_plate,null,464815,464815,1.0
+trip_updates,2026-10-29,timestamp,"timestamp[ns, tz=+09:00]",464815,0,0.0
+trip_updates,2026-10-29,stop_sequence,int64,464815,0,0.0
+trip_updates,2026-10-29,stop_id,string,464815,0,0.0
+trip_updates,2026-10-29,arrival_delay,null,464815,464815,1.0
+trip_updates,2026-10-29,arrival_time,timestamp[ns],464815,464815,1.0
+trip_updates,2026-10-29,arrival_uncertainty,null,464815,464815,1.0
+trip_updates,2026-10-29,departure_delay,double,464815,7688,0.01654
+trip_updates,2026-10-29,departure_time,"timestamp[ns, tz=+09:00]",464815,219,0.000471
+trip_updates,2026-10-29,departure_uncertainty,double,464815,7688,0.01654
+trip_updates,2026-10-29,schedule_relationship_stop,int64,464815,0,0.0
+trip_updates,2026-10-30,file_date,string,465710,0,0.0
+trip_updates,2026-10-30,feed_timestamp,"timestamp[ns, tz=+09:00]",465710,0,0.0
+trip_updates,2026-10-30,file_name,string,465710,0,0.0
+trip_updates,2026-10-30,trip_id,string,465710,0,0.0
+trip_updates,2026-10-30,route_id,string,465710,0,0.0
+trip_updates,2026-10-30,direction_id,int64,465710,0,0.0
+trip_updates,2026-10-30,start_time,string,465710,0,0.0
+trip_updates,2026-10-30,start_date,string,465710,0,0.0
+trip_updates,2026-10-30,schedule_relationship,int64,465710,0,0.0
+trip_updates,2026-10-30,vehicle_id,string,465710,0,0.0
+trip_updates,2026-10-30,vehicle_label,null,465710,465710,1.0
+trip_updates,2026-10-30,license_plate,null,465710,465710,1.0
+trip_updates,2026-10-30,timestamp,"timestamp[ns, tz=+09:00]",465710,0,0.0
+trip_updates,2026-10-30,stop_sequence,int64,465710,0,0.0
+trip_updates,2026-10-30,stop_id,string,465710,0,0.0
+trip_updates,2026-10-30,arrival_delay,null,465710,465710,1.0
+trip_updates,2026-10-30,arrival_time,timestamp[ns],465710,465710,1.0
+trip_updates,2026-10-30,arrival_uncertainty,null,465710,465710,1.0
+trip_updates,2026-10-30,departure_delay,double,465710,1538,0.003302
+trip_updates,2026-10-30,departure_time,"timestamp[ns, tz=+09:00]",465710,0,0.0
+trip_updates,2026-10-30,departure_uncertainty,double,465710,1538,0.003302
+trip_updates,2026-10-30,schedule_relationship_stop,int64,465710,0,0.0
+trip_updates,2026-10-31,file_date,string,440114,0,0.0
+trip_updates,2026-10-31,feed_timestamp,"timestamp[ns, tz=+09:00]",440114,0,0.0
+trip_updates,2026-10-31,file_name,string,440114,0,0.0
+trip_updates,2026-10-31,trip_id,string,440114,0,0.0
+trip_updates,2026-10-31,route_id,string,440114,0,0.0
+trip_updates,2026-10-31,direction_id,int64,440114,0,0.0
+trip_updates,2026-10-31,start_time,string,440114,0,0.0
+trip_updates,2026-10-31,start_date,string,440114,0,0.0
+trip_updates,2026-10-31,schedule_relationship,int64,440114,0,0.0
+trip_updates,2026-10-31,vehicle_id,string,440114,0,0.0
+trip_updates,2026-10-31,vehicle_label,null,440114,440114,1.0
+trip_updates,2026-10-31,license_plate,null,440114,440114,1.0
+trip_updates,2026-10-31,timestamp,"timestamp[ns, tz=+09:00]",440114,0,0.0
+trip_updates,2026-10-31,stop_sequence,int64,440114,0,0.0
+trip_updates,2026-10-31,stop_id,string,440114,0,0.0
+trip_updates,2026-10-31,arrival_delay,null,440114,440114,1.0
+trip_updates,2026-10-31,arrival_time,timestamp[ns],440114,440114,1.0
+trip_updates,2026-10-31,arrival_uncertainty,null,440114,440114,1.0
+trip_updates,2026-10-31,departure_delay,double,440114,1236,0.002808
+trip_updates,2026-10-31,departure_time,"timestamp[ns, tz=+09:00]",440114,666,0.001513
+trip_updates,2026-10-31,departure_uncertainty,double,440114,1236,0.002808
+trip_updates,2026-10-31,schedule_relationship_stop,int64,440114,0,0.0
+trip_updates,2026-11-01,file_date,string,456276,0,0.0
+trip_updates,2026-11-01,feed_timestamp,"timestamp[ns, tz=+09:00]",456276,0,0.0
+trip_updates,2026-11-01,file_name,string,456276,0,0.0
+trip_updates,2026-11-01,trip_id,string,456276,0,0.0
+trip_updates,2026-11-01,route_id,string,456276,0,0.0
+trip_updates,2026-11-01,direction_id,int64,456276,0,0.0
+trip_updates,2026-11-01,start_time,string,456276,0,0.0
+trip_updates,2026-11-01,start_date,string,456276,0,0.0
+trip_updates,2026-11-01,schedule_relationship,int64,456276,0,0.0
+trip_updates,2026-11-01,vehicle_id,string,456276,0,0.0
+trip_updates,2026-11-01,vehicle_label,null,456276,456276,1.0
+trip_updates,2026-11-01,license_plate,null,456276,456276,1.0
+trip_updates,2026-11-01,timestamp,"timestamp[ns, tz=+09:00]",456276,0,0.0
+trip_updates,2026-11-01,stop_sequence,int64,456276,0,0.0
+trip_updates,2026-11-01,stop_id,string,456276,0,0.0
+trip_updates,2026-11-01,arrival_delay,null,456276,456276,1.0
+trip_updates,2026-11-01,arrival_time,timestamp[ns],456276,456276,1.0
+trip_updates,2026-11-01,arrival_uncertainty,null,456276,456276,1.0
+trip_updates,2026-11-01,departure_delay,double,456276,10128,0.022197
+trip_updates,2026-11-01,departure_time,"timestamp[ns, tz=+09:00]",456276,1896,0.004155
+trip_updates,2026-11-01,departure_uncertainty,double,456276,10128,0.022197
+trip_updates,2026-11-01,schedule_relationship_stop,int64,456276,0,0.0
+trip_updates,2026-11-02,file_date,string,446497,0,0.0
+trip_updates,2026-11-02,feed_timestamp,"timestamp[ns, tz=+09:00]",446497,0,0.0
+trip_updates,2026-11-02,file_name,string,446497,0,0.0
+trip_updates,2026-11-02,trip_id,string,446497,0,0.0
+trip_updates,2026-11-02,route_id,string,446497,0,0.0
+trip_updates,2026-11-02,direction_id,int64,446497,0,0.0
+trip_updates,2026-11-02,start_time,string,446497,0,0.0
+trip_updates,2026-11-02,start_date,string,446497,0,0.0
+trip_updates,2026-11-02,schedule_relationship,int64,446497,0,0.0
+trip_updates,2026-11-02,vehicle_id,string,446497,0,0.0
+trip_updates,2026-11-02,vehicle_label,null,446497,446497,1.0
+trip_updates,2026-11-02,license_plate,null,446497,446497,1.0
+trip_updates,2026-11-02,timestamp,"timestamp[ns, tz=+09:00]",446497,0,0.0
+trip_updates,2026-11-02,stop_sequence,int64,446497,0,0.0
+trip_updates,2026-11-02,stop_id,string,446497,0,0.0
+trip_updates,2026-11-02,arrival_delay,null,446497,446497,1.0
+trip_updates,2026-11-02,arrival_time,timestamp[ns],446497,446497,1.0
+trip_updates,2026-11-02,arrival_uncertainty,null,446497,446497,1.0
+trip_updates,2026-11-02,departure_delay,double,446497,3624,0.008117
+trip_updates,2026-11-02,departure_time,"timestamp[ns, tz=+09:00]",446497,1154,0.002585
+trip_updates,2026-11-02,departure_uncertainty,double,446497,3624,0.008117
+trip_updates,2026-11-02,schedule_relationship_stop,int64,446497,0,0.0
+trip_updates,2026-11-03,file_date,string,465599,0,0.0
+trip_updates,2026-11-03,feed_timestamp,"timestamp[ns, tz=+09:00]",465599,0,0.0
+trip_updates,2026-11-03,file_name,string,465599,0,0.0
+trip_updates,2026-11-03,trip_id,string,465599,0,0.0
+trip_updates,2026-11-03,route_id,string,465599,0,0.0
+trip_updates,2026-11-03,direction_id,int64,465599,0,0.0
+trip_updates,2026-11-03,start_time,string,465599,0,0.0
+trip_updates,2026-11-03,start_date,string,465599,0,0.0
+trip_updates,2026-11-03,schedule_relationship,int64,465599,0,0.0
+trip_updates,2026-11-03,vehicle_id,string,465599,0,0.0
+trip_updates,2026-11-03,vehicle_label,null,465599,465599,1.0
+trip_updates,2026-11-03,license_plate,null,465599,465599,1.0
+trip_updates,2026-11-03,timestamp,"timestamp[ns, tz=+09:00]",465599,0,0.0
+trip_updates,2026-11-03,stop_sequence,int64,465599,0,0.0
+trip_updates,2026-11-03,stop_id,string,465599,0,0.0
+trip_updates,2026-11-03,arrival_delay,null,465599,465599,1.0
+trip_updates,2026-11-03,arrival_time,timestamp[ns],465599,465599,1.0
+trip_updates,2026-11-03,arrival_uncertainty,null,465599,465599,1.0
+trip_updates,2026-11-03,departure_delay,double,465599,12593,0.027047
+trip_updates,2026-11-03,departure_time,"timestamp[ns, tz=+09:00]",465599,1430,0.003071
+trip_updates,2026-11-03,departure_uncertainty,double,465599,12593,0.027047
+trip_updates,2026-11-03,schedule_relationship_stop,int64,465599,0,0.0
+trip_updates,2026-11-04,file_date,string,462332,0,0.0
+trip_updates,2026-11-04,feed_timestamp,"timestamp[ns, tz=+09:00]",462332,0,0.0
+trip_updates,2026-11-04,file_name,string,462332,0,0.0
+trip_updates,2026-11-04,trip_id,string,462332,0,0.0
+trip_updates,2026-11-04,route_id,string,462332,0,0.0
+trip_updates,2026-11-04,direction_id,int64,462332,0,0.0
+trip_updates,2026-11-04,start_time,string,462332,0,0.0
+trip_updates,2026-11-04,start_date,string,462332,0,0.0
+trip_updates,2026-11-04,schedule_relationship,int64,462332,0,0.0
+trip_updates,2026-11-04,vehicle_id,string,462332,0,0.0
+trip_updates,2026-11-04,vehicle_label,null,462332,462332,1.0
+trip_updates,2026-11-04,license_plate,null,462332,462332,1.0
+trip_updates,2026-11-04,timestamp,"timestamp[ns, tz=+09:00]",462332,0,0.0
+trip_updates,2026-11-04,stop_sequence,int64,462332,0,0.0
+trip_updates,2026-11-04,stop_id,string,462332,0,0.0
+trip_updates,2026-11-04,arrival_delay,null,462332,462332,1.0
+trip_updates,2026-11-04,arrival_time,timestamp[ns],462332,462332,1.0
+trip_updates,2026-11-04,arrival_uncertainty,null,462332,462332,1.0
+trip_updates,2026-11-04,departure_delay,double,462332,4856,0.010503
+trip_updates,2026-11-04,departure_time,"timestamp[ns, tz=+09:00]",462332,4,9e-06
+trip_updates,2026-11-04,departure_uncertainty,double,462332,4856,0.010503
+trip_updates,2026-11-04,schedule_relationship_stop,int64,462332,0,0.0
+trip_updates,2026-11-05,file_date,string,400988,0,0.0
+trip_updates,2026-11-05,feed_timestamp,"timestamp[ns, tz=+09:00]",400988,0,0.0
+trip_updates,2026-11-05,file_name,string,400988,0,0.0
+trip_updates,2026-11-05,trip_id,string,400988,0,0.0
+trip_updates,2026-11-05,route_id,string,400988,0,0.0
+trip_updates,2026-11-05,direction_id,int64,400988,0,0.0
+trip_updates,2026-11-05,start_time,string,400988,0,0.0
+trip_updates,2026-11-05,start_date,string,400988,0,0.0
+trip_updates,2026-11-05,schedule_relationship,int64,400988,0,0.0
+trip_updates,2026-11-05,vehicle_id,string,400988,0,0.0
+trip_updates,2026-11-05,vehicle_label,null,400988,400988,1.0
+trip_updates,2026-11-05,license_plate,null,400988,400988,1.0
+trip_updates,2026-11-05,timestamp,"timestamp[ns, tz=+09:00]",400988,0,0.0
+trip_updates,2026-11-05,stop_sequence,int64,400988,0,0.0
+trip_updates,2026-11-05,stop_id,string,400988,0,0.0
+trip_updates,2026-11-05,arrival_delay,null,400988,400988,1.0
+trip_updates,2026-11-05,arrival_time,timestamp[ns],400988,400988,1.0
+trip_updates,2026-11-05,arrival_uncertainty,null,400988,400988,1.0
+trip_updates,2026-11-05,departure_delay,double,400988,1641,0.004092
+trip_updates,2026-11-05,departure_time,"timestamp[ns, tz=+09:00]",400988,4,1e-05
+trip_updates,2026-11-05,departure_uncertainty,double,400988,1641,0.004092
+trip_updates,2026-11-05,schedule_relationship_stop,int64,400988,0,0.0
+trip_updates,2026-11-06,file_date,string,486468,0,0.0
+trip_updates,2026-11-06,feed_timestamp,"timestamp[ns, tz=+09:00]",486468,0,0.0
+trip_updates,2026-11-06,file_name,string,486468,0,0.0
+trip_updates,2026-11-06,trip_id,string,486468,0,0.0
+trip_updates,2026-11-06,route_id,string,486468,0,0.0
+trip_updates,2026-11-06,direction_id,int64,486468,0,0.0
+trip_updates,2026-11-06,start_time,string,486468,0,0.0
+trip_updates,2026-11-06,start_date,string,486468,0,0.0
+trip_updates,2026-11-06,schedule_relationship,int64,486468,0,0.0
+trip_updates,2026-11-06,vehicle_id,string,486468,0,0.0
+trip_updates,2026-11-06,vehicle_label,null,486468,486468,1.0
+trip_updates,2026-11-06,license_plate,null,486468,486468,1.0
+trip_updates,2026-11-06,timestamp,"timestamp[ns, tz=+09:00]",486468,0,0.0
+trip_updates,2026-11-06,stop_sequence,int64,486468,0,0.0
+trip_updates,2026-11-06,stop_id,string,486468,0,0.0
+trip_updates,2026-11-06,arrival_delay,null,486468,486468,1.0
+trip_updates,2026-11-06,arrival_time,timestamp[ns],486468,486468,1.0
+trip_updates,2026-11-06,arrival_uncertainty,null,486468,486468,1.0
+trip_updates,2026-11-06,departure_delay,double,486468,1216,0.0025
+trip_updates,2026-11-06,departure_time,"timestamp[ns, tz=+09:00]",486468,146,0.0003
+trip_updates,2026-11-06,departure_uncertainty,double,486468,1216,0.0025
+trip_updates,2026-11-06,schedule_relationship_stop,int64,486468,0,0.0
+trip_updates,2026-11-07,file_date,string,465279,0,0.0
+trip_updates,2026-11-07,feed_timestamp,"timestamp[ns, tz=+09:00]",465279,0,0.0
+trip_updates,2026-11-07,file_name,string,465279,0,0.0
+trip_updates,2026-11-07,trip_id,string,465279,0,0.0
+trip_updates,2026-11-07,route_id,string,465279,0,0.0
+trip_updates,2026-11-07,direction_id,int64,465279,0,0.0
+trip_updates,2026-11-07,start_time,string,465279,0,0.0
+trip_updates,2026-11-07,start_date,string,465279,0,0.0
+trip_updates,2026-11-07,schedule_relationship,int64,465279,0,0.0
+trip_updates,2026-11-07,vehicle_id,string,465279,0,0.0
+trip_updates,2026-11-07,vehicle_label,null,465279,465279,1.0
+trip_updates,2026-11-07,license_plate,null,465279,465279,1.0
+trip_updates,2026-11-07,timestamp,"timestamp[ns, tz=+09:00]",465279,0,0.0
+trip_updates,2026-11-07,stop_sequence,int64,465279,0,0.0
+trip_updates,2026-11-07,stop_id,string,465279,0,0.0
+trip_updates,2026-11-07,arrival_delay,null,465279,465279,1.0
+trip_updates,2026-11-07,arrival_time,timestamp[ns],465279,465279,1.0
+trip_updates,2026-11-07,arrival_uncertainty,null,465279,465279,1.0
+trip_updates,2026-11-07,departure_delay,double,465279,20513,0.044088
+trip_updates,2026-11-07,departure_time,"timestamp[ns, tz=+09:00]",465279,168,0.000361
+trip_updates,2026-11-07,departure_uncertainty,double,465279,20513,0.044088
+trip_updates,2026-11-07,schedule_relationship_stop,int64,465279,0,0.0
+trip_updates,2026-11-08,file_date,string,448496,0,0.0
+trip_updates,2026-11-08,feed_timestamp,"timestamp[ns, tz=+09:00]",448496,0,0.0
+trip_updates,2026-11-08,file_name,string,448496,0,0.0
+trip_updates,2026-11-08,trip_id,string,448496,0,0.0
+trip_updates,2026-11-08,route_id,string,448496,0,0.0
+trip_updates,2026-11-08,direction_id,int64,448496,0,0.0
+trip_updates,2026-11-08,start_time,string,448496,0,0.0
+trip_updates,2026-11-08,start_date,string,448496,0,0.0
+trip_updates,2026-11-08,schedule_relationship,int64,448496,0,0.0
+trip_updates,2026-11-08,vehicle_id,string,448496,0,0.0
+trip_updates,2026-11-08,vehicle_label,null,448496,448496,1.0
+trip_updates,2026-11-08,license_plate,null,448496,448496,1.0
+trip_updates,2026-11-08,timestamp,"timestamp[ns, tz=+09:00]",448496,0,0.0
+trip_updates,2026-11-08,stop_sequence,int64,448496,0,0.0
+trip_updates,2026-11-08,stop_id,string,448496,0,0.0
+trip_updates,2026-11-08,arrival_delay,null,448496,448496,1.0
+trip_updates,2026-11-08,arrival_time,timestamp[ns],448496,448496,1.0
+trip_updates,2026-11-08,arrival_uncertainty,null,448496,448496,1.0
+trip_updates,2026-11-08,departure_delay,double,448496,20353,0.045381
+trip_updates,2026-11-08,departure_time,"timestamp[ns, tz=+09:00]",448496,917,0.002045
+trip_updates,2026-11-08,departure_uncertainty,double,448496,20353,0.045381
+trip_updates,2026-11-08,schedule_relationship_stop,int64,448496,0,0.0
+trip_updates,2026-11-09,file_date,string,468515,0,0.0
+trip_updates,2026-11-09,feed_timestamp,"timestamp[ns, tz=+09:00]",468515,0,0.0
+trip_updates,2026-11-09,file_name,string,468515,0,0.0
+trip_updates,2026-11-09,trip_id,string,468515,0,0.0
+trip_updates,2026-11-09,route_id,string,468515,0,0.0
+trip_updates,2026-11-09,direction_id,int64,468515,0,0.0
+trip_updates,2026-11-09,start_time,string,468515,0,0.0
+trip_updates,2026-11-09,start_date,string,468515,0,0.0
+trip_updates,2026-11-09,schedule_relationship,int64,468515,0,0.0
+trip_updates,2026-11-09,vehicle_id,string,468515,0,0.0
+trip_updates,2026-11-09,vehicle_label,null,468515,468515,1.0
+trip_updates,2026-11-09,license_plate,null,468515,468515,1.0
+trip_updates,2026-11-09,timestamp,"timestamp[ns, tz=+09:00]",468515,0,0.0
+trip_updates,2026-11-09,stop_sequence,int64,468515,0,0.0
+trip_updates,2026-11-09,stop_id,string,468515,0,0.0
+trip_updates,2026-11-09,arrival_delay,null,468515,468515,1.0
+trip_updates,2026-11-09,arrival_time,timestamp[ns],468515,468515,1.0
+trip_updates,2026-11-09,arrival_uncertainty,null,468515,468515,1.0
+trip_updates,2026-11-09,departure_delay,double,468515,253,0.00054
+trip_updates,2026-11-09,departure_time,"timestamp[ns, tz=+09:00]",468515,12,2.6e-05
+trip_updates,2026-11-09,departure_uncertainty,double,468515,253,0.00054
+trip_updates,2026-11-09,schedule_relationship_stop,int64,468515,0,0.0
+trip_updates,2026-11-10,file_date,string,472943,0,0.0
+trip_updates,2026-11-10,feed_timestamp,"timestamp[ns, tz=+09:00]",472943,0,0.0
+trip_updates,2026-11-10,file_name,string,472943,0,0.0
+trip_updates,2026-11-10,trip_id,string,472943,0,0.0
+trip_updates,2026-11-10,route_id,string,472943,0,0.0
+trip_updates,2026-11-10,direction_id,int64,472943,0,0.0
+trip_updates,2026-11-10,start_time,string,472943,0,0.0
+trip_updates,2026-11-10,start_date,string,472943,0,0.0
+trip_updates,2026-11-10,schedule_relationship,int64,472943,0,0.0
+trip_updates,2026-11-10,vehicle_id,string,472943,0,0.0
+trip_updates,2026-11-10,vehicle_label,null,472943,472943,1.0
+trip_updates,2026-11-10,license_plate,null,472943,472943,1.0
+trip_updates,2026-11-10,timestamp,"timestamp[ns, tz=+09:00]",472943,0,0.0
+trip_updates,2026-11-10,stop_sequence,int64,472943,0,0.0
+trip_updates,2026-11-10,stop_id,string,472943,0,0.0
+trip_updates,2026-11-10,arrival_delay,null,472943,472943,1.0
+trip_updates,2026-11-10,arrival_time,timestamp[ns],472943,472943,1.0
+trip_updates,2026-11-10,arrival_uncertainty,null,472943,472943,1.0
+trip_updates,2026-11-10,departure_delay,double,472943,667,0.00141
+trip_updates,2026-11-10,departure_time,"timestamp[ns, tz=+09:00]",472943,0,0.0
+trip_updates,2026-11-10,departure_uncertainty,double,472943,667,0.00141
+trip_updates,2026-11-10,schedule_relationship_stop,int64,472943,0,0.0
+trip_updates,2026-11-11,file_date,string,471368,0,0.0
+trip_updates,2026-11-11,feed_timestamp,"timestamp[ns, tz=+09:00]",471368,0,0.0
+trip_updates,2026-11-11,file_name,string,471368,0,0.0
+trip_updates,2026-11-11,trip_id,string,471368,0,0.0
+trip_updates,2026-11-11,route_id,string,471368,0,0.0
+trip_updates,2026-11-11,direction_id,int64,471368,0,0.0
+trip_updates,2026-11-11,start_time,string,471368,0,0.0
+trip_updates,2026-11-11,start_date,string,471368,0,0.0
+trip_updates,2026-11-11,schedule_relationship,int64,471368,0,0.0
+trip_updates,2026-11-11,vehicle_id,string,471368,0,0.0
+trip_updates,2026-11-11,vehicle_label,null,471368,471368,1.0
+trip_updates,2026-11-11,license_plate,null,471368,471368,1.0
+trip_updates,2026-11-11,timestamp,"timestamp[ns, tz=+09:00]",471368,0,0.0
+trip_updates,2026-11-11,stop_sequence,int64,471368,0,0.0
+trip_updates,2026-11-11,stop_id,string,471368,0,0.0
+trip_updates,2026-11-11,arrival_delay,null,471368,471368,1.0
+trip_updates,2026-11-11,arrival_time,timestamp[ns],471368,471368,1.0
+trip_updates,2026-11-11,arrival_uncertainty,null,471368,471368,1.0
+trip_updates,2026-11-11,departure_delay,double,471368,490,0.00104
+trip_updates,2026-11-11,departure_time,"timestamp[ns, tz=+09:00]",471368,9,1.9e-05
+trip_updates,2026-11-11,departure_uncertainty,double,471368,490,0.00104
+trip_updates,2026-11-11,schedule_relationship_stop,int64,471368,0,0.0
+trip_updates,2026-11-12,file_date,string,476854,0,0.0
+trip_updates,2026-11-12,feed_timestamp,"timestamp[ns, tz=+09:00]",476854,0,0.0
+trip_updates,2026-11-12,file_name,string,476854,0,0.0
+trip_updates,2026-11-12,trip_id,string,476854,0,0.0
+trip_updates,2026-11-12,route_id,string,476854,0,0.0
+trip_updates,2026-11-12,direction_id,int64,476854,0,0.0
+trip_updates,2026-11-12,start_time,string,476854,0,0.0
+trip_updates,2026-11-12,start_date,string,476854,0,0.0
+trip_updates,2026-11-12,schedule_relationship,int64,476854,0,0.0
+trip_updates,2026-11-12,vehicle_id,string,476854,0,0.0
+trip_updates,2026-11-12,vehicle_label,null,476854,476854,1.0
+trip_updates,2026-11-12,license_plate,null,476854,476854,1.0
+trip_updates,2026-11-12,timestamp,"timestamp[ns, tz=+09:00]",476854,0,0.0
+trip_updates,2026-11-12,stop_sequence,int64,476854,0,0.0
+trip_updates,2026-11-12,stop_id,string,476854,0,0.0
+trip_updates,2026-11-12,arrival_delay,null,476854,476854,1.0
+trip_updates,2026-11-12,arrival_time,timestamp[ns],476854,476854,1.0
+trip_updates,2026-11-12,arrival_uncertainty,null,476854,476854,1.0
+trip_updates,2026-11-12,departure_delay,double,476854,9174,0.019239
+trip_updates,2026-11-12,departure_time,"timestamp[ns, tz=+09:00]",476854,919,0.001927
+trip_updates,2026-11-12,departure_uncertainty,double,476854,9174,0.019239
+trip_updates,2026-11-12,schedule_relationship_stop,int64,476854,0,0.0
+trip_updates,2026-11-13,file_date,string,485899,0,0.0
+trip_updates,2026-11-13,feed_timestamp,"timestamp[ns, tz=+09:00]",485899,0,0.0
+trip_updates,2026-11-13,file_name,string,485899,0,0.0
+trip_updates,2026-11-13,trip_id,string,485899,0,0.0
+trip_updates,2026-11-13,route_id,string,485899,0,0.0
+trip_updates,2026-11-13,direction_id,int64,485899,0,0.0
+trip_updates,2026-11-13,start_time,string,485899,0,0.0
+trip_updates,2026-11-13,start_date,string,485899,0,0.0
+trip_updates,2026-11-13,schedule_relationship,int64,485899,0,0.0
+trip_updates,2026-11-13,vehicle_id,string,485899,0,0.0
+trip_updates,2026-11-13,vehicle_label,null,485899,485899,1.0
+trip_updates,2026-11-13,license_plate,null,485899,485899,1.0
+trip_updates,2026-11-13,timestamp,"timestamp[ns, tz=+09:00]",485899,0,0.0
+trip_updates,2026-11-13,stop_sequence,int64,485899,0,0.0
+trip_updates,2026-11-13,stop_id,string,485899,0,0.0
+trip_updates,2026-11-13,arrival_delay,null,485899,485899,1.0
+trip_updates,2026-11-13,arrival_time,timestamp[ns],485899,485899,1.0
+trip_updates,2026-11-13,arrival_uncertainty,null,485899,485899,1.0
+trip_updates,2026-11-13,departure_delay,double,485899,21067,0.043357
+trip_updates,2026-11-13,departure_time,"timestamp[ns, tz=+09:00]",485899,171,0.000352
+trip_updates,2026-11-13,departure_uncertainty,double,485899,21067,0.043357
+trip_updates,2026-11-13,schedule_relationship_stop,int64,485899,0,0.0
+trip_updates,2026-11-14,file_date,string,470168,0,0.0
+trip_updates,2026-11-14,feed_timestamp,"timestamp[ns, tz=+09:00]",470168,0,0.0
+trip_updates,2026-11-14,file_name,string,470168,0,0.0
+trip_updates,2026-11-14,trip_id,string,470168,0,0.0
+trip_updates,2026-11-14,route_id,string,470168,0,0.0
+trip_updates,2026-11-14,direction_id,int64,470168,0,0.0
+trip_updates,2026-11-14,start_time,string,470168,0,0.0
+trip_updates,2026-11-14,start_date,string,470168,0,0.0
+trip_updates,2026-11-14,schedule_relationship,int64,470168,0,0.0
+trip_updates,2026-11-14,vehicle_id,string,470168,0,0.0
+trip_updates,2026-11-14,vehicle_label,null,470168,470168,1.0
+trip_updates,2026-11-14,license_plate,null,470168,470168,1.0
+trip_updates,2026-11-14,timestamp,"timestamp[ns, tz=+09:00]",470168,0,0.0
+trip_updates,2026-11-14,stop_sequence,int64,470168,0,0.0
+trip_updates,2026-11-14,stop_id,string,470168,0,0.0
+trip_updates,2026-11-14,arrival_delay,null,470168,470168,1.0
+trip_updates,2026-11-14,arrival_time,timestamp[ns],470168,470168,1.0
+trip_updates,2026-11-14,arrival_uncertainty,null,470168,470168,1.0
+trip_updates,2026-11-14,departure_delay,double,470168,30670,0.065232
+trip_updates,2026-11-14,departure_time,"timestamp[ns, tz=+09:00]",470168,1325,0.002818
+trip_updates,2026-11-14,departure_uncertainty,double,470168,30670,0.065232
+trip_updates,2026-11-14,schedule_relationship_stop,int64,470168,0,0.0
+trip_updates,2026-11-15,file_date,string,452218,0,0.0
+trip_updates,2026-11-15,feed_timestamp,"timestamp[ns, tz=+09:00]",452218,0,0.0
+trip_updates,2026-11-15,file_name,string,452218,0,0.0
+trip_updates,2026-11-15,trip_id,string,452218,0,0.0
+trip_updates,2026-11-15,route_id,string,452218,0,0.0
+trip_updates,2026-11-15,direction_id,int64,452218,0,0.0
+trip_updates,2026-11-15,start_time,string,452218,0,0.0
+trip_updates,2026-11-15,start_date,string,452218,0,0.0
+trip_updates,2026-11-15,schedule_relationship,int64,452218,0,0.0
+trip_updates,2026-11-15,vehicle_id,string,452218,0,0.0
+trip_updates,2026-11-15,vehicle_label,null,452218,452218,1.0
+trip_updates,2026-11-15,license_plate,null,452218,452218,1.0
+trip_updates,2026-11-15,timestamp,"timestamp[ns, tz=+09:00]",452218,0,0.0
+trip_updates,2026-11-15,stop_sequence,int64,452218,0,0.0
+trip_updates,2026-11-15,stop_id,string,452218,0,0.0
+trip_updates,2026-11-15,arrival_delay,null,452218,452218,1.0
+trip_updates,2026-11-15,arrival_time,timestamp[ns],452218,452218,1.0
+trip_updates,2026-11-15,arrival_uncertainty,null,452218,452218,1.0
+trip_updates,2026-11-15,departure_delay,double,452218,15852,0.035054
+trip_updates,2026-11-15,departure_time,"timestamp[ns, tz=+09:00]",452218,658,0.001455
+trip_updates,2026-11-15,departure_uncertainty,double,452218,15852,0.035054
+trip_updates,2026-11-15,schedule_relationship_stop,int64,452218,0,0.0
+trip_updates,2026-11-16,file_date,string,492027,0,0.0
+trip_updates,2026-11-16,feed_timestamp,"timestamp[ns, tz=+09:00]",492027,0,0.0
+trip_updates,2026-11-16,file_name,string,492027,0,0.0
+trip_updates,2026-11-16,trip_id,string,492027,0,0.0
+trip_updates,2026-11-16,route_id,string,492027,0,0.0
+trip_updates,2026-11-16,direction_id,int64,492027,0,0.0
+trip_updates,2026-11-16,start_time,string,492027,0,0.0
+trip_updates,2026-11-16,start_date,string,492027,0,0.0
+trip_updates,2026-11-16,schedule_relationship,int64,492027,0,0.0
+trip_updates,2026-11-16,vehicle_id,string,492027,0,0.0
+trip_updates,2026-11-16,vehicle_label,null,492027,492027,1.0
+trip_updates,2026-11-16,license_plate,null,492027,492027,1.0
+trip_updates,2026-11-16,timestamp,"timestamp[ns, tz=+09:00]",492027,0,0.0
+trip_updates,2026-11-16,stop_sequence,int64,492027,0,0.0
+trip_updates,2026-11-16,stop_id,string,492027,0,0.0
+trip_updates,2026-11-16,arrival_delay,null,492027,492027,1.0
+trip_updates,2026-11-16,arrival_time,timestamp[ns],492027,492027,1.0
+trip_updates,2026-11-16,arrival_uncertainty,null,492027,492027,1.0
+trip_updates,2026-11-16,departure_delay,double,492027,18119,0.036825
+trip_updates,2026-11-16,departure_time,"timestamp[ns, tz=+09:00]",492027,643,0.001307
+trip_updates,2026-11-16,departure_uncertainty,double,492027,18119,0.036825
+trip_updates,2026-11-16,schedule_relationship_stop,int64,492027,0,0.0
+trip_updates,2026-11-17,file_date,string,506032,0,0.0
+trip_updates,2026-11-17,feed_timestamp,"timestamp[ns, tz=+09:00]",506032,0,0.0
+trip_updates,2026-11-17,file_name,string,506032,0,0.0
+trip_updates,2026-11-17,trip_id,string,506032,0,0.0
+trip_updates,2026-11-17,route_id,string,506032,0,0.0
+trip_updates,2026-11-17,direction_id,int64,506032,0,0.0
+trip_updates,2026-11-17,start_time,string,506032,0,0.0
+trip_updates,2026-11-17,start_date,string,506032,0,0.0
+trip_updates,2026-11-17,schedule_relationship,int64,506032,0,0.0
+trip_updates,2026-11-17,vehicle_id,string,506032,0,0.0
+trip_updates,2026-11-17,vehicle_label,null,506032,506032,1.0
+trip_updates,2026-11-17,license_plate,null,506032,506032,1.0
+trip_updates,2026-11-17,timestamp,"timestamp[ns, tz=+09:00]",506032,0,0.0
+trip_updates,2026-11-17,stop_sequence,int64,506032,0,0.0
+trip_updates,2026-11-17,stop_id,string,506032,0,0.0
+trip_updates,2026-11-17,arrival_delay,null,506032,506032,1.0
+trip_updates,2026-11-17,arrival_time,timestamp[ns],506032,506032,1.0
+trip_updates,2026-11-17,arrival_uncertainty,null,506032,506032,1.0
+trip_updates,2026-11-17,departure_delay,double,506032,20728,0.040962
+trip_updates,2026-11-17,departure_time,"timestamp[ns, tz=+09:00]",506032,1380,0.002727
+trip_updates,2026-11-17,departure_uncertainty,double,506032,20728,0.040962
+trip_updates,2026-11-17,schedule_relationship_stop,int64,506032,0,0.0
+trip_updates,2026-11-18,file_date,string,486208,0,0.0
+trip_updates,2026-11-18,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",486208,0,0.0
+trip_updates,2026-11-18,file_name,string,486208,0,0.0
+trip_updates,2026-11-18,trip_id,string,486208,0,0.0
+trip_updates,2026-11-18,route_id,string,486208,0,0.0
+trip_updates,2026-11-18,direction_id,int64,486208,0,0.0
+trip_updates,2026-11-18,start_time,string,486208,0,0.0
+trip_updates,2026-11-18,start_date,string,486208,0,0.0
+trip_updates,2026-11-18,schedule_relationship,int64,486208,0,0.0
+trip_updates,2026-11-18,vehicle_id,string,486208,0,0.0
+trip_updates,2026-11-18,vehicle_label,null,486208,486208,1.0
+trip_updates,2026-11-18,license_plate,null,486208,486208,1.0
+trip_updates,2026-11-18,timestamp,"timestamp[ns, tz=Asia/Tokyo]",486208,0,0.0
+trip_updates,2026-11-18,stop_sequence,int64,486208,0,0.0
+trip_updates,2026-11-18,stop_id,string,486208,0,0.0
+trip_updates,2026-11-18,arrival_delay,null,486208,486208,1.0
+trip_updates,2026-11-18,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",486208,486208,1.0
+trip_updates,2026-11-18,arrival_uncertainty,null,486208,486208,1.0
+trip_updates,2026-11-18,departure_delay,double,486208,15885,0.032671
+trip_updates,2026-11-18,departure_time,"timestamp[ns, tz=Asia/Tokyo]",486208,2639,0.005428
+trip_updates,2026-11-18,departure_uncertainty,double,486208,15885,0.032671
+trip_updates,2026-11-18,schedule_relationship_stop,int64,486208,0,0.0
+trip_updates,2026-11-19,file_date,string,492912,0,0.0
+trip_updates,2026-11-19,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",492912,0,0.0
+trip_updates,2026-11-19,file_name,string,492912,0,0.0
+trip_updates,2026-11-19,trip_id,string,492912,0,0.0
+trip_updates,2026-11-19,route_id,string,492912,0,0.0
+trip_updates,2026-11-19,direction_id,int64,492912,0,0.0
+trip_updates,2026-11-19,start_time,string,492912,0,0.0
+trip_updates,2026-11-19,start_date,string,492912,0,0.0
+trip_updates,2026-11-19,schedule_relationship,int64,492912,0,0.0
+trip_updates,2026-11-19,vehicle_id,string,492912,0,0.0
+trip_updates,2026-11-19,vehicle_label,null,492912,492912,1.0
+trip_updates,2026-11-19,license_plate,null,492912,492912,1.0
+trip_updates,2026-11-19,timestamp,"timestamp[ns, tz=Asia/Tokyo]",492912,0,0.0
+trip_updates,2026-11-19,stop_sequence,int64,492912,0,0.0
+trip_updates,2026-11-19,stop_id,string,492912,0,0.0
+trip_updates,2026-11-19,arrival_delay,null,492912,492912,1.0
+trip_updates,2026-11-19,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",492912,492912,1.0
+trip_updates,2026-11-19,arrival_uncertainty,null,492912,492912,1.0
+trip_updates,2026-11-19,departure_delay,double,492912,16248,0.032963
+trip_updates,2026-11-19,departure_time,"timestamp[ns, tz=Asia/Tokyo]",492912,1556,0.003157
+trip_updates,2026-11-19,departure_uncertainty,double,492912,16248,0.032963
+trip_updates,2026-11-19,schedule_relationship_stop,int64,492912,0,0.0
+trip_updates,2026-11-20,file_date,string,507463,0,0.0
+trip_updates,2026-11-20,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",507463,0,0.0
+trip_updates,2026-11-20,file_name,string,507463,0,0.0
+trip_updates,2026-11-20,trip_id,string,507463,0,0.0
+trip_updates,2026-11-20,route_id,string,507463,0,0.0
+trip_updates,2026-11-20,direction_id,int64,507463,0,0.0
+trip_updates,2026-11-20,start_time,string,507463,0,0.0
+trip_updates,2026-11-20,start_date,string,507463,0,0.0
+trip_updates,2026-11-20,schedule_relationship,int64,507463,0,0.0
+trip_updates,2026-11-20,vehicle_id,string,507463,0,0.0
+trip_updates,2026-11-20,vehicle_label,null,507463,507463,1.0
+trip_updates,2026-11-20,license_plate,null,507463,507463,1.0
+trip_updates,2026-11-20,timestamp,"timestamp[ns, tz=Asia/Tokyo]",507463,0,0.0
+trip_updates,2026-11-20,stop_sequence,int64,507463,0,0.0
+trip_updates,2026-11-20,stop_id,string,507463,0,0.0
+trip_updates,2026-11-20,arrival_delay,null,507463,507463,1.0
+trip_updates,2026-11-20,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",507463,507463,1.0
+trip_updates,2026-11-20,arrival_uncertainty,null,507463,507463,1.0
+trip_updates,2026-11-20,departure_delay,double,507463,18920,0.037284
+trip_updates,2026-11-20,departure_time,"timestamp[ns, tz=Asia/Tokyo]",507463,1820,0.003586
+trip_updates,2026-11-20,departure_uncertainty,double,507463,18920,0.037284
+trip_updates,2026-11-20,schedule_relationship_stop,int64,507463,0,0.0
+trip_updates,2026-11-21,file_date,string,500235,0,0.0
+trip_updates,2026-11-21,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",500235,0,0.0
+trip_updates,2026-11-21,file_name,string,500235,0,0.0
+trip_updates,2026-11-21,trip_id,string,500235,0,0.0
+trip_updates,2026-11-21,route_id,string,500235,0,0.0
+trip_updates,2026-11-21,direction_id,int64,500235,0,0.0
+trip_updates,2026-11-21,start_time,string,500235,0,0.0
+trip_updates,2026-11-21,start_date,string,500235,0,0.0
+trip_updates,2026-11-21,schedule_relationship,int64,500235,0,0.0
+trip_updates,2026-11-21,vehicle_id,string,500235,0,0.0
+trip_updates,2026-11-21,vehicle_label,null,500235,500235,1.0
+trip_updates,2026-11-21,license_plate,null,500235,500235,1.0
+trip_updates,2026-11-21,timestamp,"timestamp[ns, tz=Asia/Tokyo]",500235,0,0.0
+trip_updates,2026-11-21,stop_sequence,int64,500235,0,0.0
+trip_updates,2026-11-21,stop_id,string,500235,0,0.0
+trip_updates,2026-11-21,arrival_delay,null,500235,500235,1.0
+trip_updates,2026-11-21,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",500235,500235,1.0
+trip_updates,2026-11-21,arrival_uncertainty,null,500235,500235,1.0
+trip_updates,2026-11-21,departure_delay,double,500235,57700,0.115346
+trip_updates,2026-11-21,departure_time,"timestamp[ns, tz=Asia/Tokyo]",500235,12707,0.025402
+trip_updates,2026-11-21,departure_uncertainty,double,500235,57700,0.115346
+trip_updates,2026-11-21,schedule_relationship_stop,int64,500235,0,0.0
+trip_updates,2026-11-22,file_date,string,517167,0,0.0
+trip_updates,2026-11-22,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",517167,0,0.0
+trip_updates,2026-11-22,file_name,string,517167,0,0.0
+trip_updates,2026-11-22,trip_id,string,517167,0,0.0
+trip_updates,2026-11-22,route_id,string,517167,0,0.0
+trip_updates,2026-11-22,direction_id,int64,517167,0,0.0
+trip_updates,2026-11-22,start_time,string,517167,0,0.0
+trip_updates,2026-11-22,start_date,string,517167,0,0.0
+trip_updates,2026-11-22,schedule_relationship,int64,517167,0,0.0
+trip_updates,2026-11-22,vehicle_id,string,517167,0,0.0
+trip_updates,2026-11-22,vehicle_label,null,517167,517167,1.0
+trip_updates,2026-11-22,license_plate,null,517167,517167,1.0
+trip_updates,2026-11-22,timestamp,"timestamp[ns, tz=Asia/Tokyo]",517167,0,0.0
+trip_updates,2026-11-22,stop_sequence,int64,517167,0,0.0
+trip_updates,2026-11-22,stop_id,string,517167,0,0.0
+trip_updates,2026-11-22,arrival_delay,null,517167,517167,1.0
+trip_updates,2026-11-22,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",517167,517167,1.0
+trip_updates,2026-11-22,arrival_uncertainty,null,517167,517167,1.0
+trip_updates,2026-11-22,departure_delay,double,517167,110474,0.213614
+trip_updates,2026-11-22,departure_time,"timestamp[ns, tz=Asia/Tokyo]",517167,17677,0.03418
+trip_updates,2026-11-22,departure_uncertainty,double,517167,110474,0.213614
+trip_updates,2026-11-22,schedule_relationship_stop,int64,517167,0,0.0
+trip_updates,2026-11-23,file_date,string,473618,0,0.0
+trip_updates,2026-11-23,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",473618,0,0.0
+trip_updates,2026-11-23,file_name,string,473618,0,0.0
+trip_updates,2026-11-23,trip_id,string,473618,0,0.0
+trip_updates,2026-11-23,route_id,string,473618,0,0.0
+trip_updates,2026-11-23,direction_id,int64,473618,0,0.0
+trip_updates,2026-11-23,start_time,string,473618,0,0.0
+trip_updates,2026-11-23,start_date,string,473618,0,0.0
+trip_updates,2026-11-23,schedule_relationship,int64,473618,0,0.0
+trip_updates,2026-11-23,vehicle_id,string,473618,0,0.0
+trip_updates,2026-11-23,vehicle_label,null,473618,473618,1.0
+trip_updates,2026-11-23,license_plate,null,473618,473618,1.0
+trip_updates,2026-11-23,timestamp,"timestamp[ns, tz=Asia/Tokyo]",473618,0,0.0
+trip_updates,2026-11-23,stop_sequence,int64,473618,0,0.0
+trip_updates,2026-11-23,stop_id,string,473618,0,0.0
+trip_updates,2026-11-23,arrival_delay,null,473618,473618,1.0
+trip_updates,2026-11-23,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",473618,473618,1.0
+trip_updates,2026-11-23,arrival_uncertainty,null,473618,473618,1.0
+trip_updates,2026-11-23,departure_delay,double,473618,34326,0.072476
+trip_updates,2026-11-23,departure_time,"timestamp[ns, tz=Asia/Tokyo]",473618,6856,0.014476
+trip_updates,2026-11-23,departure_uncertainty,double,473618,34326,0.072476
+trip_updates,2026-11-23,schedule_relationship_stop,int64,473618,0,0.0
+trip_updates,2026-11-24,file_date,string,494196,0,0.0
+trip_updates,2026-11-24,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",494196,0,0.0
+trip_updates,2026-11-24,file_name,string,494196,0,0.0
+trip_updates,2026-11-24,trip_id,string,494196,0,0.0
+trip_updates,2026-11-24,route_id,string,494196,0,0.0
+trip_updates,2026-11-24,direction_id,int64,494196,0,0.0
+trip_updates,2026-11-24,start_time,string,494196,0,0.0
+trip_updates,2026-11-24,start_date,string,494196,0,0.0
+trip_updates,2026-11-24,schedule_relationship,int64,494196,0,0.0
+trip_updates,2026-11-24,vehicle_id,string,494196,0,0.0
+trip_updates,2026-11-24,vehicle_label,null,494196,494196,1.0
+trip_updates,2026-11-24,license_plate,null,494196,494196,1.0
+trip_updates,2026-11-24,timestamp,"timestamp[ns, tz=Asia/Tokyo]",494196,0,0.0
+trip_updates,2026-11-24,stop_sequence,int64,494196,0,0.0
+trip_updates,2026-11-24,stop_id,string,494196,0,0.0
+trip_updates,2026-11-24,arrival_delay,null,494196,494196,1.0
+trip_updates,2026-11-24,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",494196,494196,1.0
+trip_updates,2026-11-24,arrival_uncertainty,null,494196,494196,1.0
+trip_updates,2026-11-24,departure_delay,double,494196,22310,0.045144
+trip_updates,2026-11-24,departure_time,"timestamp[ns, tz=Asia/Tokyo]",494196,1708,0.003456
+trip_updates,2026-11-24,departure_uncertainty,double,494196,22310,0.045144
+trip_updates,2026-11-24,schedule_relationship_stop,int64,494196,0,0.0
+trip_updates,2026-11-25,file_date,string,502867,0,0.0
+trip_updates,2026-11-25,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",502867,0,0.0
+trip_updates,2026-11-25,file_name,string,502867,0,0.0
+trip_updates,2026-11-25,trip_id,string,502867,0,0.0
+trip_updates,2026-11-25,route_id,string,502867,0,0.0
+trip_updates,2026-11-25,direction_id,int64,502867,0,0.0
+trip_updates,2026-11-25,start_time,string,502867,0,0.0
+trip_updates,2026-11-25,start_date,string,502867,0,0.0
+trip_updates,2026-11-25,schedule_relationship,int64,502867,0,0.0
+trip_updates,2026-11-25,vehicle_id,string,502867,0,0.0
+trip_updates,2026-11-25,vehicle_label,null,502867,502867,1.0
+trip_updates,2026-11-25,license_plate,null,502867,502867,1.0
+trip_updates,2026-11-25,timestamp,"timestamp[ns, tz=Asia/Tokyo]",502867,0,0.0
+trip_updates,2026-11-25,stop_sequence,int64,502867,0,0.0
+trip_updates,2026-11-25,stop_id,string,502867,0,0.0
+trip_updates,2026-11-25,arrival_delay,null,502867,502867,1.0
+trip_updates,2026-11-25,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",502867,502867,1.0
+trip_updates,2026-11-25,arrival_uncertainty,null,502867,502867,1.0
+trip_updates,2026-11-25,departure_delay,double,502867,27148,0.053986
+trip_updates,2026-11-25,departure_time,"timestamp[ns, tz=Asia/Tokyo]",502867,228,0.000453
+trip_updates,2026-11-25,departure_uncertainty,double,502867,27148,0.053986
+trip_updates,2026-11-25,schedule_relationship_stop,int64,502867,0,0.0
+trip_updates,2026-11-26,file_date,string,497265,0,0.0
+trip_updates,2026-11-26,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",497265,0,0.0
+trip_updates,2026-11-26,file_name,string,497265,0,0.0
+trip_updates,2026-11-26,trip_id,string,497265,0,0.0
+trip_updates,2026-11-26,route_id,string,497265,0,0.0
+trip_updates,2026-11-26,direction_id,int64,497265,0,0.0
+trip_updates,2026-11-26,start_time,string,497265,0,0.0
+trip_updates,2026-11-26,start_date,string,497265,0,0.0
+trip_updates,2026-11-26,schedule_relationship,int64,497265,0,0.0
+trip_updates,2026-11-26,vehicle_id,string,497265,0,0.0
+trip_updates,2026-11-26,vehicle_label,null,497265,497265,1.0
+trip_updates,2026-11-26,license_plate,null,497265,497265,1.0
+trip_updates,2026-11-26,timestamp,"timestamp[ns, tz=Asia/Tokyo]",497265,0,0.0
+trip_updates,2026-11-26,stop_sequence,int64,497265,0,0.0
+trip_updates,2026-11-26,stop_id,string,497265,0,0.0
+trip_updates,2026-11-26,arrival_delay,null,497265,497265,1.0
+trip_updates,2026-11-26,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",497265,497265,1.0
+trip_updates,2026-11-26,arrival_uncertainty,null,497265,497265,1.0
+trip_updates,2026-11-26,departure_delay,double,497265,24679,0.049629
+trip_updates,2026-11-26,departure_time,"timestamp[ns, tz=Asia/Tokyo]",497265,1127,0.002266
+trip_updates,2026-11-26,departure_uncertainty,double,497265,24679,0.049629
+trip_updates,2026-11-26,schedule_relationship_stop,int64,497265,0,0.0
+trip_updates,2026-11-27,file_date,string,512646,0,0.0
+trip_updates,2026-11-27,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",512646,0,0.0
+trip_updates,2026-11-27,file_name,string,512646,0,0.0
+trip_updates,2026-11-27,trip_id,string,512646,0,0.0
+trip_updates,2026-11-27,route_id,string,512646,0,0.0
+trip_updates,2026-11-27,direction_id,int64,512646,0,0.0
+trip_updates,2026-11-27,start_time,string,512646,0,0.0
+trip_updates,2026-11-27,start_date,string,512646,0,0.0
+trip_updates,2026-11-27,schedule_relationship,int64,512646,0,0.0
+trip_updates,2026-11-27,vehicle_id,string,512646,0,0.0
+trip_updates,2026-11-27,vehicle_label,null,512646,512646,1.0
+trip_updates,2026-11-27,license_plate,null,512646,512646,1.0
+trip_updates,2026-11-27,timestamp,"timestamp[ns, tz=Asia/Tokyo]",512646,0,0.0
+trip_updates,2026-11-27,stop_sequence,int64,512646,0,0.0
+trip_updates,2026-11-27,stop_id,string,512646,0,0.0
+trip_updates,2026-11-27,arrival_delay,null,512646,512646,1.0
+trip_updates,2026-11-27,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",512646,512646,1.0
+trip_updates,2026-11-27,arrival_uncertainty,null,512646,512646,1.0
+trip_updates,2026-11-27,departure_delay,double,512646,29254,0.057065
+trip_updates,2026-11-27,departure_time,"timestamp[ns, tz=Asia/Tokyo]",512646,3340,0.006515
+trip_updates,2026-11-27,departure_uncertainty,double,512646,29254,0.057065
+trip_updates,2026-11-27,schedule_relationship_stop,int64,512646,0,0.0
+trip_updates,2026-11-28,file_date,string,484049,0,0.0
+trip_updates,2026-11-28,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",484049,0,0.0
+trip_updates,2026-11-28,file_name,string,484049,0,0.0
+trip_updates,2026-11-28,trip_id,string,484049,0,0.0
+trip_updates,2026-11-28,route_id,string,484049,0,0.0
+trip_updates,2026-11-28,direction_id,int64,484049,0,0.0
+trip_updates,2026-11-28,start_time,string,484049,0,0.0
+trip_updates,2026-11-28,start_date,string,484049,0,0.0
+trip_updates,2026-11-28,schedule_relationship,int64,484049,0,0.0
+trip_updates,2026-11-28,vehicle_id,string,484049,0,0.0
+trip_updates,2026-11-28,vehicle_label,null,484049,484049,1.0
+trip_updates,2026-11-28,license_plate,null,484049,484049,1.0
+trip_updates,2026-11-28,timestamp,"timestamp[ns, tz=Asia/Tokyo]",484049,0,0.0
+trip_updates,2026-11-28,stop_sequence,int64,484049,0,0.0
+trip_updates,2026-11-28,stop_id,string,484049,0,0.0
+trip_updates,2026-11-28,arrival_delay,null,484049,484049,1.0
+trip_updates,2026-11-28,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",484049,484049,1.0
+trip_updates,2026-11-28,arrival_uncertainty,null,484049,484049,1.0
+trip_updates,2026-11-28,departure_delay,double,484049,48722,0.100655
+trip_updates,2026-11-28,departure_time,"timestamp[ns, tz=Asia/Tokyo]",484049,1998,0.004128
+trip_updates,2026-11-28,departure_uncertainty,double,484049,48722,0.100655
+trip_updates,2026-11-28,schedule_relationship_stop,int64,484049,0,0.0
+trip_updates,2026-11-29,file_date,string,475526,0,0.0
+trip_updates,2026-11-29,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",475526,0,0.0
+trip_updates,2026-11-29,file_name,string,475526,0,0.0
+trip_updates,2026-11-29,trip_id,string,475526,0,0.0
+trip_updates,2026-11-29,route_id,string,475526,0,0.0
+trip_updates,2026-11-29,direction_id,int64,475526,0,0.0
+trip_updates,2026-11-29,start_time,string,475526,0,0.0
+trip_updates,2026-11-29,start_date,string,475526,0,0.0
+trip_updates,2026-11-29,schedule_relationship,int64,475526,0,0.0
+trip_updates,2026-11-29,vehicle_id,string,475526,0,0.0
+trip_updates,2026-11-29,vehicle_label,null,475526,475526,1.0
+trip_updates,2026-11-29,license_plate,null,475526,475526,1.0
+trip_updates,2026-11-29,timestamp,"timestamp[ns, tz=Asia/Tokyo]",475526,0,0.0
+trip_updates,2026-11-29,stop_sequence,int64,475526,0,0.0
+trip_updates,2026-11-29,stop_id,string,475526,0,0.0
+trip_updates,2026-11-29,arrival_delay,null,475526,475526,1.0
+trip_updates,2026-11-29,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",475526,475526,1.0
+trip_updates,2026-11-29,arrival_uncertainty,null,475526,475526,1.0
+trip_updates,2026-11-29,departure_delay,double,475526,32512,0.068371
+trip_updates,2026-11-29,departure_time,"timestamp[ns, tz=Asia/Tokyo]",475526,1644,0.003457
+trip_updates,2026-11-29,departure_uncertainty,double,475526,32512,0.068371
+trip_updates,2026-11-29,schedule_relationship_stop,int64,475526,0,0.0
+trip_updates,2026-11-30,file_date,string,498713,0,0.0
+trip_updates,2026-11-30,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",498713,0,0.0
+trip_updates,2026-11-30,file_name,string,498713,0,0.0
+trip_updates,2026-11-30,trip_id,string,498713,0,0.0
+trip_updates,2026-11-30,route_id,string,498713,0,0.0
+trip_updates,2026-11-30,direction_id,int64,498713,0,0.0
+trip_updates,2026-11-30,start_time,string,498713,0,0.0
+trip_updates,2026-11-30,start_date,string,498713,0,0.0
+trip_updates,2026-11-30,schedule_relationship,int64,498713,0,0.0
+trip_updates,2026-11-30,vehicle_id,string,498713,0,0.0
+trip_updates,2026-11-30,vehicle_label,null,498713,498713,1.0
+trip_updates,2026-11-30,license_plate,null,498713,498713,1.0
+trip_updates,2026-11-30,timestamp,"timestamp[ns, tz=Asia/Tokyo]",498713,0,0.0
+trip_updates,2026-11-30,stop_sequence,int64,498713,0,0.0
+trip_updates,2026-11-30,stop_id,string,498713,0,0.0
+trip_updates,2026-11-30,arrival_delay,null,498713,498713,1.0
+trip_updates,2026-11-30,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",498713,498713,1.0
+trip_updates,2026-11-30,arrival_uncertainty,null,498713,498713,1.0
+trip_updates,2026-11-30,departure_delay,double,498713,22817,0.045752
+trip_updates,2026-11-30,departure_time,"timestamp[ns, tz=Asia/Tokyo]",498713,2035,0.004081
+trip_updates,2026-11-30,departure_uncertainty,double,498713,22817,0.045752
+trip_updates,2026-11-30,schedule_relationship_stop,int64,498713,0,0.0
+trip_updates,2026-12-01,file_date,string,493687,0,0.0
+trip_updates,2026-12-01,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",493687,0,0.0
+trip_updates,2026-12-01,file_name,string,493687,0,0.0
+trip_updates,2026-12-01,trip_id,string,493687,0,0.0
+trip_updates,2026-12-01,route_id,string,493687,0,0.0
+trip_updates,2026-12-01,direction_id,int64,493687,0,0.0
+trip_updates,2026-12-01,start_time,string,493687,0,0.0
+trip_updates,2026-12-01,start_date,string,493687,0,0.0
+trip_updates,2026-12-01,schedule_relationship,int64,493687,0,0.0
+trip_updates,2026-12-01,vehicle_id,string,493687,0,0.0
+trip_updates,2026-12-01,vehicle_label,null,493687,493687,1.0
+trip_updates,2026-12-01,license_plate,null,493687,493687,1.0
+trip_updates,2026-12-01,timestamp,"timestamp[ns, tz=Asia/Tokyo]",493687,0,0.0
+trip_updates,2026-12-01,stop_sequence,int64,493687,0,0.0
+trip_updates,2026-12-01,stop_id,string,493687,0,0.0
+trip_updates,2026-12-01,arrival_delay,null,493687,493687,1.0
+trip_updates,2026-12-01,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",493687,493687,1.0
+trip_updates,2026-12-01,arrival_uncertainty,null,493687,493687,1.0
+trip_updates,2026-12-01,departure_delay,double,493687,19166,0.038822
+trip_updates,2026-12-01,departure_time,"timestamp[ns, tz=Asia/Tokyo]",493687,1007,0.00204
+trip_updates,2026-12-01,departure_uncertainty,double,493687,19166,0.038822
+trip_updates,2026-12-01,schedule_relationship_stop,int64,493687,0,0.0
+trip_updates,2026-12-02,file_date,string,92968,0,0.0
+trip_updates,2026-12-02,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",92968,0,0.0
+trip_updates,2026-12-02,file_name,string,92968,0,0.0
+trip_updates,2026-12-02,trip_id,string,92968,0,0.0
+trip_updates,2026-12-02,route_id,string,92968,0,0.0
+trip_updates,2026-12-02,direction_id,int64,92968,0,0.0
+trip_updates,2026-12-02,start_time,string,92968,0,0.0
+trip_updates,2026-12-02,start_date,string,92968,0,0.0
+trip_updates,2026-12-02,schedule_relationship,int64,92968,0,0.0
+trip_updates,2026-12-02,vehicle_id,string,92968,0,0.0
+trip_updates,2026-12-02,vehicle_label,null,92968,92968,1.0
+trip_updates,2026-12-02,license_plate,null,92968,92968,1.0
+trip_updates,2026-12-02,timestamp,"timestamp[ns, tz=Asia/Tokyo]",92968,0,0.0
+trip_updates,2026-12-02,stop_sequence,int64,92968,0,0.0
+trip_updates,2026-12-02,stop_id,string,92968,0,0.0
+trip_updates,2026-12-02,arrival_delay,null,92968,92968,1.0
+trip_updates,2026-12-02,arrival_time,"timestamp[ns, tz=Asia/Tokyo]",92968,92968,1.0
+trip_updates,2026-12-02,arrival_uncertainty,null,92968,92968,1.0
+trip_updates,2026-12-02,departure_delay,double,92968,2628,0.028268
+trip_updates,2026-12-02,departure_time,"timestamp[ns, tz=Asia/Tokyo]",92968,2,2.2e-05
+trip_updates,2026-12-02,departure_uncertainty,double,92968,2628,0.028268
+trip_updates,2026-12-02,schedule_relationship_stop,int64,92968,0,0.0
+vehicle_positions,2026-10-28,file_date,string,26596,0,0.0
+vehicle_positions,2026-10-28,feed_timestamp,"timestamp[ns, tz=+09:00]",26596,0,0.0
+vehicle_positions,2026-10-28,file_name,string,26596,0,0.0
+vehicle_positions,2026-10-28,trip_id,string,26596,0,0.0
+vehicle_positions,2026-10-28,route_id,string,26596,0,0.0
+vehicle_positions,2026-10-28,direction_id,int64,26596,0,0.0
+vehicle_positions,2026-10-28,start_time,string,26596,0,0.0
+vehicle_positions,2026-10-28,start_date,string,26596,0,0.0
+vehicle_positions,2026-10-28,vehicle_id,string,26596,0,0.0
+vehicle_positions,2026-10-28,vehicle_label,null,26596,26596,1.0
+vehicle_positions,2026-10-28,license_plate,null,26596,26596,1.0
+vehicle_positions,2026-10-28,latitude,double,26596,0,0.0
+vehicle_positions,2026-10-28,longitude,double,26596,0,0.0
+vehicle_positions,2026-10-28,bearing,double,26596,0,0.0
+vehicle_positions,2026-10-28,odometer,null,26596,26596,1.0
+vehicle_positions,2026-10-28,speed,double,26596,0,0.0
+vehicle_positions,2026-10-28,current_stop_sequence,int64,26596,0,0.0
+vehicle_positions,2026-10-28,current_status,int64,26596,0,0.0
+vehicle_positions,2026-10-28,timestamp,"timestamp[ns, tz=+09:00]",26596,0,0.0
+vehicle_positions,2026-10-28,congestion_level,int64,26596,0,0.0
+vehicle_positions,2026-10-28,stop_id,string,26596,0,0.0
+vehicle_positions,2026-10-28,occupancy_status,int64,26596,0,0.0
+vehicle_positions,2026-10-29,file_date,string,26903,0,0.0
+vehicle_positions,2026-10-29,feed_timestamp,"timestamp[ns, tz=+09:00]",26903,0,0.0
+vehicle_positions,2026-10-29,file_name,string,26903,0,0.0
+vehicle_positions,2026-10-29,trip_id,string,26903,0,0.0
+vehicle_positions,2026-10-29,route_id,string,26903,0,0.0
+vehicle_positions,2026-10-29,direction_id,int64,26903,0,0.0
+vehicle_positions,2026-10-29,start_time,string,26903,0,0.0
+vehicle_positions,2026-10-29,start_date,string,26903,0,0.0
+vehicle_positions,2026-10-29,vehicle_id,string,26903,0,0.0
+vehicle_positions,2026-10-29,vehicle_label,null,26903,26903,1.0
+vehicle_positions,2026-10-29,license_plate,null,26903,26903,1.0
+vehicle_positions,2026-10-29,latitude,double,26903,0,0.0
+vehicle_positions,2026-10-29,longitude,double,26903,0,0.0
+vehicle_positions,2026-10-29,bearing,double,26903,0,0.0
+vehicle_positions,2026-10-29,odometer,null,26903,26903,1.0
+vehicle_positions,2026-10-29,speed,double,26903,0,0.0
+vehicle_positions,2026-10-29,current_stop_sequence,int64,26903,0,0.0
+vehicle_positions,2026-10-29,current_status,int64,26903,0,0.0
+vehicle_positions,2026-10-29,timestamp,"timestamp[ns, tz=+09:00]",26903,0,0.0
+vehicle_positions,2026-10-29,congestion_level,int64,26903,0,0.0
+vehicle_positions,2026-10-29,stop_id,string,26903,0,0.0
+vehicle_positions,2026-10-29,occupancy_status,int64,26903,0,0.0
+vehicle_positions,2026-10-30,file_date,string,28280,0,0.0
+vehicle_positions,2026-10-30,feed_timestamp,"timestamp[ns, tz=+09:00]",28280,0,0.0
+vehicle_positions,2026-10-30,file_name,string,28280,0,0.0
+vehicle_positions,2026-10-30,trip_id,string,28280,0,0.0
+vehicle_positions,2026-10-30,route_id,string,28280,0,0.0
+vehicle_positions,2026-10-30,direction_id,int64,28280,0,0.0
+vehicle_positions,2026-10-30,start_time,string,28280,0,0.0
+vehicle_positions,2026-10-30,start_date,string,28280,0,0.0
+vehicle_positions,2026-10-30,vehicle_id,string,28280,0,0.0
+vehicle_positions,2026-10-30,vehicle_label,null,28280,28280,1.0
+vehicle_positions,2026-10-30,license_plate,null,28280,28280,1.0
+vehicle_positions,2026-10-30,latitude,double,28280,0,0.0
+vehicle_positions,2026-10-30,longitude,double,28280,0,0.0
+vehicle_positions,2026-10-30,bearing,double,28280,0,0.0
+vehicle_positions,2026-10-30,odometer,null,28280,28280,1.0
+vehicle_positions,2026-10-30,speed,double,28280,0,0.0
+vehicle_positions,2026-10-30,current_stop_sequence,int64,28280,0,0.0
+vehicle_positions,2026-10-30,current_status,int64,28280,0,0.0
+vehicle_positions,2026-10-30,timestamp,"timestamp[ns, tz=+09:00]",28280,0,0.0
+vehicle_positions,2026-10-30,congestion_level,int64,28280,0,0.0
+vehicle_positions,2026-10-30,stop_id,string,28280,0,0.0
+vehicle_positions,2026-10-30,occupancy_status,int64,28280,0,0.0
+vehicle_positions,2026-10-31,file_date,string,25744,0,0.0
+vehicle_positions,2026-10-31,feed_timestamp,"timestamp[ns, tz=+09:00]",25744,0,0.0
+vehicle_positions,2026-10-31,file_name,string,25744,0,0.0
+vehicle_positions,2026-10-31,trip_id,string,25744,0,0.0
+vehicle_positions,2026-10-31,route_id,string,25744,0,0.0
+vehicle_positions,2026-10-31,direction_id,int64,25744,0,0.0
+vehicle_positions,2026-10-31,start_time,string,25744,0,0.0
+vehicle_positions,2026-10-31,start_date,string,25744,0,0.0
+vehicle_positions,2026-10-31,vehicle_id,string,25744,0,0.0
+vehicle_positions,2026-10-31,vehicle_label,null,25744,25744,1.0
+vehicle_positions,2026-10-31,license_plate,null,25744,25744,1.0
+vehicle_positions,2026-10-31,latitude,double,25744,4,0.000155
+vehicle_positions,2026-10-31,longitude,double,25744,4,0.000155
+vehicle_positions,2026-10-31,bearing,double,25744,4,0.000155
+vehicle_positions,2026-10-31,odometer,null,25744,25744,1.0
+vehicle_positions,2026-10-31,speed,double,25744,4,0.000155
+vehicle_positions,2026-10-31,current_stop_sequence,int64,25744,0,0.0
+vehicle_positions,2026-10-31,current_status,int64,25744,0,0.0
+vehicle_positions,2026-10-31,timestamp,"timestamp[ns, tz=+09:00]",25744,0,0.0
+vehicle_positions,2026-10-31,congestion_level,int64,25744,0,0.0
+vehicle_positions,2026-10-31,stop_id,string,25744,0,0.0
+vehicle_positions,2026-10-31,occupancy_status,int64,25744,0,0.0
+vehicle_positions,2026-11-01,file_date,string,26712,0,0.0
+vehicle_positions,2026-11-01,feed_timestamp,"timestamp[ns, tz=+09:00]",26712,0,0.0
+vehicle_positions,2026-11-01,file_name,string,26712,0,0.0
+vehicle_positions,2026-11-01,trip_id,string,26712,0,0.0
+vehicle_positions,2026-11-01,route_id,string,26712,0,0.0
+vehicle_positions,2026-11-01,direction_id,int64,26712,0,0.0
+vehicle_positions,2026-11-01,start_time,string,26712,0,0.0
+vehicle_positions,2026-11-01,start_date,string,26712,0,0.0
+vehicle_positions,2026-11-01,vehicle_id,string,26712,0,0.0
+vehicle_positions,2026-11-01,vehicle_label,null,26712,26712,1.0
+vehicle_positions,2026-11-01,license_plate,null,26712,26712,1.0
+vehicle_positions,2026-11-01,latitude,double,26712,643,0.024072
+vehicle_positions,2026-11-01,longitude,double,26712,643,0.024072
+vehicle_positions,2026-11-01,bearing,double,26712,643,0.024072
+vehicle_positions,2026-11-01,odometer,null,26712,26712,1.0
+vehicle_positions,2026-11-01,speed,double,26712,643,0.024072
+vehicle_positions,2026-11-01,current_stop_sequence,int64,26712,0,0.0
+vehicle_positions,2026-11-01,current_status,int64,26712,0,0.0
+vehicle_positions,2026-11-01,timestamp,"timestamp[ns, tz=+09:00]",26712,0,0.0
+vehicle_positions,2026-11-01,congestion_level,int64,26712,0,0.0
+vehicle_positions,2026-11-01,stop_id,string,26712,0,0.0
+vehicle_positions,2026-11-01,occupancy_status,int64,26712,0,0.0
+vehicle_positions,2026-11-02,file_date,string,25332,0,0.0
+vehicle_positions,2026-11-02,feed_timestamp,"timestamp[ns, tz=+09:00]",25332,0,0.0
+vehicle_positions,2026-11-02,file_name,string,25332,0,0.0
+vehicle_positions,2026-11-02,trip_id,string,25332,0,0.0
+vehicle_positions,2026-11-02,route_id,string,25332,0,0.0
+vehicle_positions,2026-11-02,direction_id,int64,25332,0,0.0
+vehicle_positions,2026-11-02,start_time,string,25332,0,0.0
+vehicle_positions,2026-11-02,start_date,string,25332,0,0.0
+vehicle_positions,2026-11-02,vehicle_id,string,25332,0,0.0
+vehicle_positions,2026-11-02,vehicle_label,null,25332,25332,1.0
+vehicle_positions,2026-11-02,license_plate,null,25332,25332,1.0
+vehicle_positions,2026-11-02,latitude,double,25332,153,0.00604
+vehicle_positions,2026-11-02,longitude,double,25332,153,0.00604
+vehicle_positions,2026-11-02,bearing,double,25332,153,0.00604
+vehicle_positions,2026-11-02,odometer,null,25332,25332,1.0
+vehicle_positions,2026-11-02,speed,double,25332,153,0.00604
+vehicle_positions,2026-11-02,current_stop_sequence,int64,25332,0,0.0
+vehicle_positions,2026-11-02,current_status,int64,25332,0,0.0
+vehicle_positions,2026-11-02,timestamp,"timestamp[ns, tz=+09:00]",25332,0,0.0
+vehicle_positions,2026-11-02,congestion_level,int64,25332,0,0.0
+vehicle_positions,2026-11-02,stop_id,string,25332,0,0.0
+vehicle_positions,2026-11-02,occupancy_status,int64,25332,0,0.0
+vehicle_positions,2026-11-03,file_date,string,27071,0,0.0
+vehicle_positions,2026-11-03,feed_timestamp,"timestamp[ns, tz=+09:00]",27071,0,0.0
+vehicle_positions,2026-11-03,file_name,string,27071,0,0.0
+vehicle_positions,2026-11-03,trip_id,string,27071,0,0.0
+vehicle_positions,2026-11-03,route_id,string,27071,0,0.0
+vehicle_positions,2026-11-03,direction_id,int64,27071,0,0.0
+vehicle_positions,2026-11-03,start_time,string,27071,0,0.0
+vehicle_positions,2026-11-03,start_date,string,27071,0,0.0
+vehicle_positions,2026-11-03,vehicle_id,string,27071,0,0.0
+vehicle_positions,2026-11-03,vehicle_label,null,27071,27071,1.0
+vehicle_positions,2026-11-03,license_plate,null,27071,27071,1.0
+vehicle_positions,2026-11-03,latitude,double,27071,222,0.008201
+vehicle_positions,2026-11-03,longitude,double,27071,222,0.008201
+vehicle_positions,2026-11-03,bearing,double,27071,222,0.008201
+vehicle_positions,2026-11-03,odometer,null,27071,27071,1.0
+vehicle_positions,2026-11-03,speed,double,27071,222,0.008201
+vehicle_positions,2026-11-03,current_stop_sequence,int64,27071,0,0.0
+vehicle_positions,2026-11-03,current_status,int64,27071,0,0.0
+vehicle_positions,2026-11-03,timestamp,"timestamp[ns, tz=+09:00]",27071,0,0.0
+vehicle_positions,2026-11-03,congestion_level,int64,27071,0,0.0
+vehicle_positions,2026-11-03,stop_id,string,27071,0,0.0
+vehicle_positions,2026-11-03,occupancy_status,int64,27071,0,0.0
+vehicle_positions,2026-11-04,file_date,string,26519,0,0.0
+vehicle_positions,2026-11-04,feed_timestamp,"timestamp[ns, tz=+09:00]",26519,0,0.0
+vehicle_positions,2026-11-04,file_name,string,26519,0,0.0
+vehicle_positions,2026-11-04,trip_id,string,26519,0,0.0
+vehicle_positions,2026-11-04,route_id,string,26519,0,0.0
+vehicle_positions,2026-11-04,direction_id,int64,26519,0,0.0
+vehicle_positions,2026-11-04,start_time,string,26519,0,0.0
+vehicle_positions,2026-11-04,start_date,string,26519,0,0.0
+vehicle_positions,2026-11-04,vehicle_id,string,26519,0,0.0
+vehicle_positions,2026-11-04,vehicle_label,null,26519,26519,1.0
+vehicle_positions,2026-11-04,license_plate,null,26519,26519,1.0
+vehicle_positions,2026-11-04,latitude,double,26519,112,0.004223
+vehicle_positions,2026-11-04,longitude,double,26519,112,0.004223
+vehicle_positions,2026-11-04,bearing,double,26519,112,0.004223
+vehicle_positions,2026-11-04,odometer,null,26519,26519,1.0
+vehicle_positions,2026-11-04,speed,double,26519,112,0.004223
+vehicle_positions,2026-11-04,current_stop_sequence,int64,26519,0,0.0
+vehicle_positions,2026-11-04,current_status,int64,26519,0,0.0
+vehicle_positions,2026-11-04,timestamp,"timestamp[ns, tz=+09:00]",26519,0,0.0
+vehicle_positions,2026-11-04,congestion_level,int64,26519,0,0.0
+vehicle_positions,2026-11-04,stop_id,string,26519,0,0.0
+vehicle_positions,2026-11-04,occupancy_status,int64,26519,0,0.0
+vehicle_positions,2026-11-05,file_date,string,24819,0,0.0
+vehicle_positions,2026-11-05,feed_timestamp,"timestamp[ns, tz=+09:00]",24819,0,0.0
+vehicle_positions,2026-11-05,file_name,string,24819,0,0.0
+vehicle_positions,2026-11-05,trip_id,string,24819,0,0.0
+vehicle_positions,2026-11-05,route_id,string,24819,0,0.0
+vehicle_positions,2026-11-05,direction_id,int64,24819,0,0.0
+vehicle_positions,2026-11-05,start_time,string,24819,0,0.0
+vehicle_positions,2026-11-05,start_date,string,24819,0,0.0
+vehicle_positions,2026-11-05,vehicle_id,string,24819,0,0.0
+vehicle_positions,2026-11-05,vehicle_label,null,24819,24819,1.0
+vehicle_positions,2026-11-05,license_plate,null,24819,24819,1.0
+vehicle_positions,2026-11-05,latitude,double,24819,10,0.000403
+vehicle_positions,2026-11-05,longitude,double,24819,10,0.000403
+vehicle_positions,2026-11-05,bearing,double,24819,10,0.000403
+vehicle_positions,2026-11-05,odometer,null,24819,24819,1.0
+vehicle_positions,2026-11-05,speed,double,24819,10,0.000403
+vehicle_positions,2026-11-05,current_stop_sequence,int64,24819,0,0.0
+vehicle_positions,2026-11-05,current_status,int64,24819,0,0.0
+vehicle_positions,2026-11-05,timestamp,"timestamp[ns, tz=+09:00]",24819,0,0.0
+vehicle_positions,2026-11-05,congestion_level,int64,24819,0,0.0
+vehicle_positions,2026-11-05,stop_id,string,24819,0,0.0
+vehicle_positions,2026-11-05,occupancy_status,int64,24819,0,0.0
+vehicle_positions,2026-11-06,file_date,string,29661,0,0.0
+vehicle_positions,2026-11-06,feed_timestamp,"timestamp[ns, tz=+09:00]",29661,0,0.0
+vehicle_positions,2026-11-06,file_name,string,29661,0,0.0
+vehicle_positions,2026-11-06,trip_id,string,29661,0,0.0
+vehicle_positions,2026-11-06,route_id,string,29661,0,0.0
+vehicle_positions,2026-11-06,direction_id,int64,29661,0,0.0
+vehicle_positions,2026-11-06,start_time,string,29661,0,0.0
+vehicle_positions,2026-11-06,start_date,string,29661,0,0.0
+vehicle_positions,2026-11-06,vehicle_id,string,29661,0,0.0
+vehicle_positions,2026-11-06,vehicle_label,null,29661,29661,1.0
+vehicle_positions,2026-11-06,license_plate,null,29661,29661,1.0
+vehicle_positions,2026-11-06,latitude,double,29661,400,0.013486
+vehicle_positions,2026-11-06,longitude,double,29661,400,0.013486
+vehicle_positions,2026-11-06,bearing,double,29661,400,0.013486
+vehicle_positions,2026-11-06,odometer,null,29661,29661,1.0
+vehicle_positions,2026-11-06,speed,double,29661,400,0.013486
+vehicle_positions,2026-11-06,current_stop_sequence,int64,29661,0,0.0
+vehicle_positions,2026-11-06,current_status,int64,29661,0,0.0
+vehicle_positions,2026-11-06,timestamp,"timestamp[ns, tz=+09:00]",29661,0,0.0
+vehicle_positions,2026-11-06,congestion_level,int64,29661,0,0.0
+vehicle_positions,2026-11-06,stop_id,string,29661,0,0.0
+vehicle_positions,2026-11-06,occupancy_status,int64,29661,0,0.0
+vehicle_positions,2026-11-07,file_date,string,27292,0,0.0
+vehicle_positions,2026-11-07,feed_timestamp,"timestamp[ns, tz=+09:00]",27292,0,0.0
+vehicle_positions,2026-11-07,file_name,string,27292,0,0.0
+vehicle_positions,2026-11-07,trip_id,string,27292,0,0.0
+vehicle_positions,2026-11-07,route_id,string,27292,0,0.0
+vehicle_positions,2026-11-07,direction_id,int64,27292,0,0.0
+vehicle_positions,2026-11-07,start_time,string,27292,0,0.0
+vehicle_positions,2026-11-07,start_date,string,27292,0,0.0
+vehicle_positions,2026-11-07,vehicle_id,string,27292,0,0.0
+vehicle_positions,2026-11-07,vehicle_label,null,27292,27292,1.0
+vehicle_positions,2026-11-07,license_plate,null,27292,27292,1.0
+vehicle_positions,2026-11-07,latitude,double,27292,173,0.006339
+vehicle_positions,2026-11-07,longitude,double,27292,173,0.006339
+vehicle_positions,2026-11-07,bearing,double,27292,173,0.006339
+vehicle_positions,2026-11-07,odometer,null,27292,27292,1.0
+vehicle_positions,2026-11-07,speed,double,27292,173,0.006339
+vehicle_positions,2026-11-07,current_stop_sequence,int64,27292,0,0.0
+vehicle_positions,2026-11-07,current_status,int64,27292,0,0.0
+vehicle_positions,2026-11-07,timestamp,"timestamp[ns, tz=+09:00]",27292,0,0.0
+vehicle_positions,2026-11-07,congestion_level,int64,27292,0,0.0
+vehicle_positions,2026-11-07,stop_id,string,27292,0,0.0
+vehicle_positions,2026-11-07,occupancy_status,int64,27292,0,0.0
+vehicle_positions,2026-11-08,file_date,string,26446,0,0.0
+vehicle_positions,2026-11-08,feed_timestamp,"timestamp[ns, tz=+09:00]",26446,0,0.0
+vehicle_positions,2026-11-08,file_name,string,26446,0,0.0
+vehicle_positions,2026-11-08,trip_id,string,26446,0,0.0
+vehicle_positions,2026-11-08,route_id,string,26446,0,0.0
+vehicle_positions,2026-11-08,direction_id,int64,26446,0,0.0
+vehicle_positions,2026-11-08,start_time,string,26446,0,0.0
+vehicle_positions,2026-11-08,start_date,string,26446,0,0.0
+vehicle_positions,2026-11-08,vehicle_id,string,26446,0,0.0
+vehicle_positions,2026-11-08,vehicle_label,null,26446,26446,1.0
+vehicle_positions,2026-11-08,license_plate,null,26446,26446,1.0
+vehicle_positions,2026-11-08,latitude,double,26446,92,0.003479
+vehicle_positions,2026-11-08,longitude,double,26446,92,0.003479
+vehicle_positions,2026-11-08,bearing,double,26446,92,0.003479
+vehicle_positions,2026-11-08,odometer,null,26446,26446,1.0
+vehicle_positions,2026-11-08,speed,double,26446,92,0.003479
+vehicle_positions,2026-11-08,current_stop_sequence,int64,26446,0,0.0
+vehicle_positions,2026-11-08,current_status,int64,26446,0,0.0
+vehicle_positions,2026-11-08,timestamp,"timestamp[ns, tz=+09:00]",26446,0,0.0
+vehicle_positions,2026-11-08,congestion_level,int64,26446,0,0.0
+vehicle_positions,2026-11-08,stop_id,string,26446,0,0.0
+vehicle_positions,2026-11-08,occupancy_status,int64,26446,0,0.0
+vehicle_positions,2026-11-09,file_date,string,29762,0,0.0
+vehicle_positions,2026-11-09,feed_timestamp,"timestamp[ns, tz=+09:00]",29762,0,0.0
+vehicle_positions,2026-11-09,file_name,string,29762,0,0.0
+vehicle_positions,2026-11-09,trip_id,string,29762,0,0.0
+vehicle_positions,2026-11-09,route_id,string,29762,0,0.0
+vehicle_positions,2026-11-09,direction_id,int64,29762,0,0.0
+vehicle_positions,2026-11-09,start_time,string,29762,0,0.0
+vehicle_positions,2026-11-09,start_date,string,29762,0,0.0
+vehicle_positions,2026-11-09,vehicle_id,string,29762,0,0.0
+vehicle_positions,2026-11-09,vehicle_label,null,29762,29762,1.0
+vehicle_positions,2026-11-09,license_plate,null,29762,29762,1.0
+vehicle_positions,2026-11-09,latitude,double,29762,88,0.002957
+vehicle_positions,2026-11-09,longitude,double,29762,88,0.002957
+vehicle_positions,2026-11-09,bearing,double,29762,88,0.002957
+vehicle_positions,2026-11-09,odometer,null,29762,29762,1.0
+vehicle_positions,2026-11-09,speed,double,29762,88,0.002957
+vehicle_positions,2026-11-09,current_stop_sequence,int64,29762,0,0.0
+vehicle_positions,2026-11-09,current_status,int64,29762,0,0.0
+vehicle_positions,2026-11-09,timestamp,"timestamp[ns, tz=+09:00]",29762,0,0.0
+vehicle_positions,2026-11-09,congestion_level,int64,29762,0,0.0
+vehicle_positions,2026-11-09,stop_id,string,29762,0,0.0
+vehicle_positions,2026-11-09,occupancy_status,int64,29762,0,0.0
+vehicle_positions,2026-11-10,file_date,string,30067,0,0.0
+vehicle_positions,2026-11-10,feed_timestamp,"timestamp[ns, tz=+09:00]",30067,0,0.0
+vehicle_positions,2026-11-10,file_name,string,30067,0,0.0
+vehicle_positions,2026-11-10,trip_id,string,30067,0,0.0
+vehicle_positions,2026-11-10,route_id,string,30067,0,0.0
+vehicle_positions,2026-11-10,direction_id,int64,30067,0,0.0
+vehicle_positions,2026-11-10,start_time,string,30067,0,0.0
+vehicle_positions,2026-11-10,start_date,string,30067,0,0.0
+vehicle_positions,2026-11-10,vehicle_id,string,30067,0,0.0
+vehicle_positions,2026-11-10,vehicle_label,null,30067,30067,1.0
+vehicle_positions,2026-11-10,license_plate,null,30067,30067,1.0
+vehicle_positions,2026-11-10,latitude,double,30067,132,0.00439
+vehicle_positions,2026-11-10,longitude,double,30067,132,0.00439
+vehicle_positions,2026-11-10,bearing,double,30067,132,0.00439
+vehicle_positions,2026-11-10,odometer,null,30067,30067,1.0
+vehicle_positions,2026-11-10,speed,double,30067,132,0.00439
+vehicle_positions,2026-11-10,current_stop_sequence,int64,30067,0,0.0
+vehicle_positions,2026-11-10,current_status,int64,30067,0,0.0
+vehicle_positions,2026-11-10,timestamp,"timestamp[ns, tz=+09:00]",30067,0,0.0
+vehicle_positions,2026-11-10,congestion_level,int64,30067,0,0.0
+vehicle_positions,2026-11-10,stop_id,string,30067,0,0.0
+vehicle_positions,2026-11-10,occupancy_status,int64,30067,0,0.0
+vehicle_positions,2026-11-11,file_date,string,29778,0,0.0
+vehicle_positions,2026-11-11,feed_timestamp,"timestamp[ns, tz=+09:00]",29778,0,0.0
+vehicle_positions,2026-11-11,file_name,string,29778,0,0.0
+vehicle_positions,2026-11-11,trip_id,string,29778,0,0.0
+vehicle_positions,2026-11-11,route_id,string,29778,0,0.0
+vehicle_positions,2026-11-11,direction_id,int64,29778,0,0.0
+vehicle_positions,2026-11-11,start_time,string,29778,0,0.0
+vehicle_positions,2026-11-11,start_date,string,29778,0,0.0
+vehicle_positions,2026-11-11,vehicle_id,string,29778,0,0.0
+vehicle_positions,2026-11-11,vehicle_label,null,29778,29778,1.0
+vehicle_positions,2026-11-11,license_plate,null,29778,29778,1.0
+vehicle_positions,2026-11-11,latitude,double,29778,401,0.013466
+vehicle_positions,2026-11-11,longitude,double,29778,401,0.013466
+vehicle_positions,2026-11-11,bearing,double,29778,401,0.013466
+vehicle_positions,2026-11-11,odometer,null,29778,29778,1.0
+vehicle_positions,2026-11-11,speed,double,29778,401,0.013466
+vehicle_positions,2026-11-11,current_stop_sequence,int64,29778,0,0.0
+vehicle_positions,2026-11-11,current_status,int64,29778,0,0.0
+vehicle_positions,2026-11-11,timestamp,"timestamp[ns, tz=+09:00]",29778,0,0.0
+vehicle_positions,2026-11-11,congestion_level,int64,29778,0,0.0
+vehicle_positions,2026-11-11,stop_id,string,29778,0,0.0
+vehicle_positions,2026-11-11,occupancy_status,int64,29778,0,0.0
+vehicle_positions,2026-11-12,file_date,string,29855,0,0.0
+vehicle_positions,2026-11-12,feed_timestamp,"timestamp[ns, tz=+09:00]",29855,0,0.0
+vehicle_positions,2026-11-12,file_name,string,29855,0,0.0
+vehicle_positions,2026-11-12,trip_id,string,29855,0,0.0
+vehicle_positions,2026-11-12,route_id,string,29855,0,0.0
+vehicle_positions,2026-11-12,direction_id,int64,29855,0,0.0
+vehicle_positions,2026-11-12,start_time,string,29855,0,0.0
+vehicle_positions,2026-11-12,start_date,string,29855,0,0.0
+vehicle_positions,2026-11-12,vehicle_id,string,29855,0,0.0
+vehicle_positions,2026-11-12,vehicle_label,null,29855,29855,1.0
+vehicle_positions,2026-11-12,license_plate,null,29855,29855,1.0
+vehicle_positions,2026-11-12,latitude,double,29855,327,0.010953
+vehicle_positions,2026-11-12,longitude,double,29855,327,0.010953
+vehicle_positions,2026-11-12,bearing,double,29855,327,0.010953
+vehicle_positions,2026-11-12,odometer,null,29855,29855,1.0
+vehicle_positions,2026-11-12,speed,double,29855,327,0.010953
+vehicle_positions,2026-11-12,current_stop_sequence,int64,29855,0,0.0
+vehicle_positions,2026-11-12,current_status,int64,29855,0,0.0
+vehicle_positions,2026-11-12,timestamp,"timestamp[ns, tz=+09:00]",29855,0,0.0
+vehicle_positions,2026-11-12,congestion_level,int64,29855,0,0.0
+vehicle_positions,2026-11-12,stop_id,string,29855,0,0.0
+vehicle_positions,2026-11-12,occupancy_status,int64,29855,0,0.0
+vehicle_positions,2026-11-13,file_date,string,30573,0,0.0
+vehicle_positions,2026-11-13,feed_timestamp,"timestamp[ns, tz=+09:00]",30573,0,0.0
+vehicle_positions,2026-11-13,file_name,string,30573,0,0.0
+vehicle_positions,2026-11-13,trip_id,string,30573,0,0.0
+vehicle_positions,2026-11-13,route_id,string,30573,0,0.0
+vehicle_positions,2026-11-13,direction_id,int64,30573,0,0.0
+vehicle_positions,2026-11-13,start_time,string,30573,0,0.0
+vehicle_positions,2026-11-13,start_date,string,30573,0,0.0
+vehicle_positions,2026-11-13,vehicle_id,string,30573,0,0.0
+vehicle_positions,2026-11-13,vehicle_label,null,30573,30573,1.0
+vehicle_positions,2026-11-13,license_plate,null,30573,30573,1.0
+vehicle_positions,2026-11-13,latitude,double,30573,357,0.011677
+vehicle_positions,2026-11-13,longitude,double,30573,357,0.011677
+vehicle_positions,2026-11-13,bearing,double,30573,357,0.011677
+vehicle_positions,2026-11-13,odometer,null,30573,30573,1.0
+vehicle_positions,2026-11-13,speed,double,30573,357,0.011677
+vehicle_positions,2026-11-13,current_stop_sequence,int64,30573,0,0.0
+vehicle_positions,2026-11-13,current_status,int64,30573,0,0.0
+vehicle_positions,2026-11-13,timestamp,"timestamp[ns, tz=+09:00]",30573,0,0.0
+vehicle_positions,2026-11-13,congestion_level,int64,30573,0,0.0
+vehicle_positions,2026-11-13,stop_id,string,30573,0,0.0
+vehicle_positions,2026-11-13,occupancy_status,int64,30573,0,0.0
+vehicle_positions,2026-11-14,file_date,string,28062,0,0.0
+vehicle_positions,2026-11-14,feed_timestamp,"timestamp[ns, tz=+09:00]",28062,0,0.0
+vehicle_positions,2026-11-14,file_name,string,28062,0,0.0
+vehicle_positions,2026-11-14,trip_id,string,28062,0,0.0
+vehicle_positions,2026-11-14,route_id,string,28062,0,0.0
+vehicle_positions,2026-11-14,direction_id,int64,28062,0,0.0
+vehicle_positions,2026-11-14,start_time,string,28062,0,0.0
+vehicle_positions,2026-11-14,start_date,string,28062,0,0.0
+vehicle_positions,2026-11-14,vehicle_id,string,28062,0,0.0
+vehicle_positions,2026-11-14,vehicle_label,null,28062,28062,1.0
+vehicle_positions,2026-11-14,license_plate,null,28062,28062,1.0
+vehicle_positions,2026-11-14,latitude,double,28062,85,0.003029
+vehicle_positions,2026-11-14,longitude,double,28062,85,0.003029
+vehicle_positions,2026-11-14,bearing,double,28062,85,0.003029
+vehicle_positions,2026-11-14,odometer,null,28062,28062,1.0
+vehicle_positions,2026-11-14,speed,double,28062,85,0.003029
+vehicle_positions,2026-11-14,current_stop_sequence,int64,28062,0,0.0
+vehicle_positions,2026-11-14,current_status,int64,28062,0,0.0
+vehicle_positions,2026-11-14,timestamp,"timestamp[ns, tz=+09:00]",28062,0,0.0
+vehicle_positions,2026-11-14,congestion_level,int64,28062,0,0.0
+vehicle_positions,2026-11-14,stop_id,string,28062,0,0.0
+vehicle_positions,2026-11-14,occupancy_status,int64,28062,0,0.0
+vehicle_positions,2026-11-15,file_date,string,26899,0,0.0
+vehicle_positions,2026-11-15,feed_timestamp,"timestamp[ns, tz=+09:00]",26899,0,0.0
+vehicle_positions,2026-11-15,file_name,string,26899,0,0.0
+vehicle_positions,2026-11-15,trip_id,string,26899,0,0.0
+vehicle_positions,2026-11-15,route_id,string,26899,0,0.0
+vehicle_positions,2026-11-15,direction_id,int64,26899,0,0.0
+vehicle_positions,2026-11-15,start_time,string,26899,0,0.0
+vehicle_positions,2026-11-15,start_date,string,26899,0,0.0
+vehicle_positions,2026-11-15,vehicle_id,string,26899,0,0.0
+vehicle_positions,2026-11-15,vehicle_label,null,26899,26899,1.0
+vehicle_positions,2026-11-15,license_plate,null,26899,26899,1.0
+vehicle_positions,2026-11-15,latitude,double,26899,766,0.028477
+vehicle_positions,2026-11-15,longitude,double,26899,766,0.028477
+vehicle_positions,2026-11-15,bearing,double,26899,766,0.028477
+vehicle_positions,2026-11-15,odometer,null,26899,26899,1.0
+vehicle_positions,2026-11-15,speed,double,26899,766,0.028477
+vehicle_positions,2026-11-15,current_stop_sequence,int64,26899,0,0.0
+vehicle_positions,2026-11-15,current_status,int64,26899,0,0.0
+vehicle_positions,2026-11-15,timestamp,"timestamp[ns, tz=+09:00]",26899,0,0.0
+vehicle_positions,2026-11-15,congestion_level,int64,26899,0,0.0
+vehicle_positions,2026-11-15,stop_id,string,26899,0,0.0
+vehicle_positions,2026-11-15,occupancy_status,int64,26899,0,0.0
+vehicle_positions,2026-11-16,file_date,string,31061,0,0.0
+vehicle_positions,2026-11-16,feed_timestamp,"timestamp[ns, tz=+09:00]",31061,0,0.0
+vehicle_positions,2026-11-16,file_name,string,31061,0,0.0
+vehicle_positions,2026-11-16,trip_id,string,31061,0,0.0
+vehicle_positions,2026-11-16,route_id,string,31061,0,0.0
+vehicle_positions,2026-11-16,direction_id,int64,31061,0,0.0
+vehicle_positions,2026-11-16,start_time,string,31061,0,0.0
+vehicle_positions,2026-11-16,start_date,string,31061,0,0.0
+vehicle_positions,2026-11-16,vehicle_id,string,31061,0,0.0
+vehicle_positions,2026-11-16,vehicle_label,null,31061,31061,1.0
+vehicle_positions,2026-11-16,license_plate,null,31061,31061,1.0
+vehicle_positions,2026-11-16,latitude,double,31061,120,0.003863
+vehicle_positions,2026-11-16,longitude,double,31061,120,0.003863
+vehicle_positions,2026-11-16,bearing,double,31061,120,0.003863
+vehicle_positions,2026-11-16,odometer,null,31061,31061,1.0
+vehicle_positions,2026-11-16,speed,double,31061,120,0.003863
+vehicle_positions,2026-11-16,current_stop_sequence,int64,31061,0,0.0
+vehicle_positions,2026-11-16,current_status,int64,31061,0,0.0
+vehicle_positions,2026-11-16,timestamp,"timestamp[ns, tz=+09:00]",31061,0,0.0
+vehicle_positions,2026-11-16,congestion_level,int64,31061,0,0.0
+vehicle_positions,2026-11-16,stop_id,string,31061,0,0.0
+vehicle_positions,2026-11-16,occupancy_status,int64,31061,0,0.0
+vehicle_positions,2026-11-17,file_date,string,31798,0,0.0
+vehicle_positions,2026-11-17,feed_timestamp,"timestamp[ns, tz=+09:00]",31798,0,0.0
+vehicle_positions,2026-11-17,file_name,string,31798,0,0.0
+vehicle_positions,2026-11-17,trip_id,string,31798,0,0.0
+vehicle_positions,2026-11-17,route_id,string,31798,0,0.0
+vehicle_positions,2026-11-17,direction_id,int64,31798,0,0.0
+vehicle_positions,2026-11-17,start_time,string,31798,0,0.0
+vehicle_positions,2026-11-17,start_date,string,31798,0,0.0
+vehicle_positions,2026-11-17,vehicle_id,string,31798,0,0.0
+vehicle_positions,2026-11-17,vehicle_label,null,31798,31798,1.0
+vehicle_positions,2026-11-17,license_plate,null,31798,31798,1.0
+vehicle_positions,2026-11-17,latitude,double,31798,109,0.003428
+vehicle_positions,2026-11-17,longitude,double,31798,109,0.003428
+vehicle_positions,2026-11-17,bearing,double,31798,109,0.003428
+vehicle_positions,2026-11-17,odometer,null,31798,31798,1.0
+vehicle_positions,2026-11-17,speed,double,31798,109,0.003428
+vehicle_positions,2026-11-17,current_stop_sequence,int64,31798,0,0.0
+vehicle_positions,2026-11-17,current_status,int64,31798,0,0.0
+vehicle_positions,2026-11-17,timestamp,"timestamp[ns, tz=+09:00]",31798,0,0.0
+vehicle_positions,2026-11-17,congestion_level,int64,31798,0,0.0
+vehicle_positions,2026-11-17,stop_id,string,31798,0,0.0
+vehicle_positions,2026-11-17,occupancy_status,int64,31798,0,0.0
+vehicle_positions,2026-11-18,file_date,string,30223,0,0.0
+vehicle_positions,2026-11-18,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",30223,0,0.0
+vehicle_positions,2026-11-18,file_name,string,30223,0,0.0
+vehicle_positions,2026-11-18,trip_id,string,30223,0,0.0
+vehicle_positions,2026-11-18,route_id,string,30223,0,0.0
+vehicle_positions,2026-11-18,direction_id,int64,30223,0,0.0
+vehicle_positions,2026-11-18,start_time,string,30223,0,0.0
+vehicle_positions,2026-11-18,start_date,string,30223,0,0.0
+vehicle_positions,2026-11-18,vehicle_id,string,30223,0,0.0
+vehicle_positions,2026-11-18,vehicle_label,null,30223,30223,1.0
+vehicle_positions,2026-11-18,license_plate,null,30223,30223,1.0
+vehicle_positions,2026-11-18,latitude,double,30223,0,0.0
+vehicle_positions,2026-11-18,longitude,double,30223,0,0.0
+vehicle_positions,2026-11-18,bearing,double,30223,0,0.0
+vehicle_positions,2026-11-18,odometer,null,30223,30223,1.0
+vehicle_positions,2026-11-18,speed,double,30223,0,0.0
+vehicle_positions,2026-11-18,current_stop_sequence,int64,30223,0,0.0
+vehicle_positions,2026-11-18,current_status,int64,30223,0,0.0
+vehicle_positions,2026-11-18,timestamp,"timestamp[ns, tz=Asia/Tokyo]",30223,0,0.0
+vehicle_positions,2026-11-18,congestion_level,int64,30223,0,0.0
+vehicle_positions,2026-11-18,stop_id,string,30223,0,0.0
+vehicle_positions,2026-11-18,occupancy_status,int64,30223,0,0.0
+vehicle_positions,2026-11-19,file_date,string,31045,0,0.0
+vehicle_positions,2026-11-19,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",31045,0,0.0
+vehicle_positions,2026-11-19,file_name,string,31045,0,0.0
+vehicle_positions,2026-11-19,trip_id,string,31045,0,0.0
+vehicle_positions,2026-11-19,route_id,string,31045,0,0.0
+vehicle_positions,2026-11-19,direction_id,int64,31045,0,0.0
+vehicle_positions,2026-11-19,start_time,string,31045,0,0.0
+vehicle_positions,2026-11-19,start_date,string,31045,0,0.0
+vehicle_positions,2026-11-19,vehicle_id,string,31045,0,0.0
+vehicle_positions,2026-11-19,vehicle_label,null,31045,31045,1.0
+vehicle_positions,2026-11-19,license_plate,null,31045,31045,1.0
+vehicle_positions,2026-11-19,latitude,double,31045,0,0.0
+vehicle_positions,2026-11-19,longitude,double,31045,0,0.0
+vehicle_positions,2026-11-19,bearing,double,31045,0,0.0
+vehicle_positions,2026-11-19,odometer,null,31045,31045,1.0
+vehicle_positions,2026-11-19,speed,double,31045,0,0.0
+vehicle_positions,2026-11-19,current_stop_sequence,int64,31045,0,0.0
+vehicle_positions,2026-11-19,current_status,int64,31045,0,0.0
+vehicle_positions,2026-11-19,timestamp,"timestamp[ns, tz=Asia/Tokyo]",31045,0,0.0
+vehicle_positions,2026-11-19,congestion_level,int64,31045,0,0.0
+vehicle_positions,2026-11-19,stop_id,string,31045,0,0.0
+vehicle_positions,2026-11-19,occupancy_status,int64,31045,0,0.0
+vehicle_positions,2026-11-20,file_date,string,31893,0,0.0
+vehicle_positions,2026-11-20,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",31893,0,0.0
+vehicle_positions,2026-11-20,file_name,string,31893,0,0.0
+vehicle_positions,2026-11-20,trip_id,string,31893,0,0.0
+vehicle_positions,2026-11-20,route_id,string,31893,0,0.0
+vehicle_positions,2026-11-20,direction_id,int64,31893,0,0.0
+vehicle_positions,2026-11-20,start_time,string,31893,0,0.0
+vehicle_positions,2026-11-20,start_date,string,31893,0,0.0
+vehicle_positions,2026-11-20,vehicle_id,string,31893,0,0.0
+vehicle_positions,2026-11-20,vehicle_label,null,31893,31893,1.0
+vehicle_positions,2026-11-20,license_plate,null,31893,31893,1.0
+vehicle_positions,2026-11-20,latitude,double,31893,0,0.0
+vehicle_positions,2026-11-20,longitude,double,31893,0,0.0
+vehicle_positions,2026-11-20,bearing,double,31893,0,0.0
+vehicle_positions,2026-11-20,odometer,null,31893,31893,1.0
+vehicle_positions,2026-11-20,speed,double,31893,0,0.0
+vehicle_positions,2026-11-20,current_stop_sequence,int64,31893,0,0.0
+vehicle_positions,2026-11-20,current_status,int64,31893,0,0.0
+vehicle_positions,2026-11-20,timestamp,"timestamp[ns, tz=Asia/Tokyo]",31893,0,0.0
+vehicle_positions,2026-11-20,congestion_level,int64,31893,0,0.0
+vehicle_positions,2026-11-20,stop_id,string,31893,0,0.0
+vehicle_positions,2026-11-20,occupancy_status,int64,31893,0,0.0
+vehicle_positions,2026-11-21,file_date,string,30363,0,0.0
+vehicle_positions,2026-11-21,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",30363,0,0.0
+vehicle_positions,2026-11-21,file_name,string,30363,0,0.0
+vehicle_positions,2026-11-21,trip_id,string,30363,0,0.0
+vehicle_positions,2026-11-21,route_id,string,30363,0,0.0
+vehicle_positions,2026-11-21,direction_id,int64,30363,0,0.0
+vehicle_positions,2026-11-21,start_time,string,30363,0,0.0
+vehicle_positions,2026-11-21,start_date,string,30363,0,0.0
+vehicle_positions,2026-11-21,vehicle_id,string,30363,0,0.0
+vehicle_positions,2026-11-21,vehicle_label,null,30363,30363,1.0
+vehicle_positions,2026-11-21,license_plate,null,30363,30363,1.0
+vehicle_positions,2026-11-21,latitude,double,30363,0,0.0
+vehicle_positions,2026-11-21,longitude,double,30363,0,0.0
+vehicle_positions,2026-11-21,bearing,double,30363,0,0.0
+vehicle_positions,2026-11-21,odometer,null,30363,30363,1.0
+vehicle_positions,2026-11-21,speed,double,30363,0,0.0
+vehicle_positions,2026-11-21,current_stop_sequence,int64,30363,0,0.0
+vehicle_positions,2026-11-21,current_status,int64,30363,0,0.0
+vehicle_positions,2026-11-21,timestamp,"timestamp[ns, tz=Asia/Tokyo]",30363,0,0.0
+vehicle_positions,2026-11-21,congestion_level,int64,30363,0,0.0
+vehicle_positions,2026-11-21,stop_id,string,30363,0,0.0
+vehicle_positions,2026-11-21,occupancy_status,int64,30363,0,0.0
+vehicle_positions,2026-11-22,file_date,string,31539,0,0.0
+vehicle_positions,2026-11-22,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",31539,0,0.0
+vehicle_positions,2026-11-22,file_name,string,31539,0,0.0
+vehicle_positions,2026-11-22,trip_id,string,31539,0,0.0
+vehicle_positions,2026-11-22,route_id,string,31539,0,0.0
+vehicle_positions,2026-11-22,direction_id,int64,31539,0,0.0
+vehicle_positions,2026-11-22,start_time,string,31539,0,0.0
+vehicle_positions,2026-11-22,start_date,string,31539,0,0.0
+vehicle_positions,2026-11-22,vehicle_id,string,31539,0,0.0
+vehicle_positions,2026-11-22,vehicle_label,null,31539,31539,1.0
+vehicle_positions,2026-11-22,license_plate,null,31539,31539,1.0
+vehicle_positions,2026-11-22,latitude,double,31539,0,0.0
+vehicle_positions,2026-11-22,longitude,double,31539,0,0.0
+vehicle_positions,2026-11-22,bearing,double,31539,0,0.0
+vehicle_positions,2026-11-22,odometer,null,31539,31539,1.0
+vehicle_positions,2026-11-22,speed,double,31539,0,0.0
+vehicle_positions,2026-11-22,current_stop_sequence,int64,31539,0,0.0
+vehicle_positions,2026-11-22,current_status,int64,31539,0,0.0
+vehicle_positions,2026-11-22,timestamp,"timestamp[ns, tz=Asia/Tokyo]",31539,0,0.0
+vehicle_positions,2026-11-22,congestion_level,int64,31539,0,0.0
+vehicle_positions,2026-11-22,stop_id,string,31539,0,0.0
+vehicle_positions,2026-11-22,occupancy_status,int64,31539,0,0.0
+vehicle_positions,2026-11-23,file_date,string,28786,0,0.0
+vehicle_positions,2026-11-23,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",28786,0,0.0
+vehicle_positions,2026-11-23,file_name,string,28786,0,0.0
+vehicle_positions,2026-11-23,trip_id,string,28786,0,0.0
+vehicle_positions,2026-11-23,route_id,string,28786,0,0.0
+vehicle_positions,2026-11-23,direction_id,int64,28786,0,0.0
+vehicle_positions,2026-11-23,start_time,string,28786,0,0.0
+vehicle_positions,2026-11-23,start_date,string,28786,0,0.0
+vehicle_positions,2026-11-23,vehicle_id,string,28786,0,0.0
+vehicle_positions,2026-11-23,vehicle_label,null,28786,28786,1.0
+vehicle_positions,2026-11-23,license_plate,null,28786,28786,1.0
+vehicle_positions,2026-11-23,latitude,double,28786,0,0.0
+vehicle_positions,2026-11-23,longitude,double,28786,0,0.0
+vehicle_positions,2026-11-23,bearing,double,28786,0,0.0
+vehicle_positions,2026-11-23,odometer,null,28786,28786,1.0
+vehicle_positions,2026-11-23,speed,double,28786,0,0.0
+vehicle_positions,2026-11-23,current_stop_sequence,int64,28786,0,0.0
+vehicle_positions,2026-11-23,current_status,int64,28786,0,0.0
+vehicle_positions,2026-11-23,timestamp,"timestamp[ns, tz=Asia/Tokyo]",28786,0,0.0
+vehicle_positions,2026-11-23,congestion_level,int64,28786,0,0.0
+vehicle_positions,2026-11-23,stop_id,string,28786,0,0.0
+vehicle_positions,2026-11-23,occupancy_status,int64,28786,0,0.0
+vehicle_positions,2026-11-24,file_date,string,30654,0,0.0
+vehicle_positions,2026-11-24,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",30654,0,0.0
+vehicle_positions,2026-11-24,file_name,string,30654,0,0.0
+vehicle_positions,2026-11-24,trip_id,string,30654,0,0.0
+vehicle_positions,2026-11-24,route_id,string,30654,0,0.0
+vehicle_positions,2026-11-24,direction_id,int64,30654,0,0.0
+vehicle_positions,2026-11-24,start_time,string,30654,0,0.0
+vehicle_positions,2026-11-24,start_date,string,30654,0,0.0
+vehicle_positions,2026-11-24,vehicle_id,string,30654,0,0.0
+vehicle_positions,2026-11-24,vehicle_label,null,30654,30654,1.0
+vehicle_positions,2026-11-24,license_plate,null,30654,30654,1.0
+vehicle_positions,2026-11-24,latitude,double,30654,19,0.00062
+vehicle_positions,2026-11-24,longitude,double,30654,19,0.00062
+vehicle_positions,2026-11-24,bearing,double,30654,19,0.00062
+vehicle_positions,2026-11-24,odometer,null,30654,30654,1.0
+vehicle_positions,2026-11-24,speed,double,30654,19,0.00062
+vehicle_positions,2026-11-24,current_stop_sequence,int64,30654,0,0.0
+vehicle_positions,2026-11-24,current_status,int64,30654,0,0.0
+vehicle_positions,2026-11-24,timestamp,"timestamp[ns, tz=Asia/Tokyo]",30654,0,0.0
+vehicle_positions,2026-11-24,congestion_level,int64,30654,0,0.0
+vehicle_positions,2026-11-24,stop_id,string,30654,0,0.0
+vehicle_positions,2026-11-24,occupancy_status,int64,30654,0,0.0
+vehicle_positions,2026-11-25,file_date,string,31190,0,0.0
+vehicle_positions,2026-11-25,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",31190,0,0.0
+vehicle_positions,2026-11-25,file_name,string,31190,0,0.0
+vehicle_positions,2026-11-25,trip_id,string,31190,0,0.0
+vehicle_positions,2026-11-25,route_id,string,31190,0,0.0
+vehicle_positions,2026-11-25,direction_id,int64,31190,0,0.0
+vehicle_positions,2026-11-25,start_time,string,31190,0,0.0
+vehicle_positions,2026-11-25,start_date,string,31190,0,0.0
+vehicle_positions,2026-11-25,vehicle_id,string,31190,0,0.0
+vehicle_positions,2026-11-25,vehicle_label,null,31190,31190,1.0
+vehicle_positions,2026-11-25,license_plate,null,31190,31190,1.0
+vehicle_positions,2026-11-25,latitude,double,31190,66,0.002116
+vehicle_positions,2026-11-25,longitude,double,31190,66,0.002116
+vehicle_positions,2026-11-25,bearing,double,31190,66,0.002116
+vehicle_positions,2026-11-25,odometer,null,31190,31190,1.0
+vehicle_positions,2026-11-25,speed,double,31190,66,0.002116
+vehicle_positions,2026-11-25,current_stop_sequence,int64,31190,0,0.0
+vehicle_positions,2026-11-25,current_status,int64,31190,0,0.0
+vehicle_positions,2026-11-25,timestamp,"timestamp[ns, tz=Asia/Tokyo]",31190,0,0.0
+vehicle_positions,2026-11-25,congestion_level,int64,31190,0,0.0
+vehicle_positions,2026-11-25,stop_id,string,31190,0,0.0
+vehicle_positions,2026-11-25,occupancy_status,int64,31190,0,0.0
+vehicle_positions,2026-11-26,file_date,string,30916,0,0.0
+vehicle_positions,2026-11-26,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",30916,0,0.0
+vehicle_positions,2026-11-26,file_name,string,30916,0,0.0
+vehicle_positions,2026-11-26,trip_id,string,30916,0,0.0
+vehicle_positions,2026-11-26,route_id,string,30916,0,0.0
+vehicle_positions,2026-11-26,direction_id,int64,30916,0,0.0
+vehicle_positions,2026-11-26,start_time,string,30916,0,0.0
+vehicle_positions,2026-11-26,start_date,string,30916,0,0.0
+vehicle_positions,2026-11-26,vehicle_id,string,30916,0,0.0
+vehicle_positions,2026-11-26,vehicle_label,null,30916,30916,1.0
+vehicle_positions,2026-11-26,license_plate,null,30916,30916,1.0
+vehicle_positions,2026-11-26,latitude,double,30916,0,0.0
+vehicle_positions,2026-11-26,longitude,double,30916,0,0.0
+vehicle_positions,2026-11-26,bearing,double,30916,0,0.0
+vehicle_positions,2026-11-26,odometer,null,30916,30916,1.0
+vehicle_positions,2026-11-26,speed,double,30916,0,0.0
+vehicle_positions,2026-11-26,current_stop_sequence,int64,30916,0,0.0
+vehicle_positions,2026-11-26,current_status,int64,30916,0,0.0
+vehicle_positions,2026-11-26,timestamp,"timestamp[ns, tz=Asia/Tokyo]",30916,0,0.0
+vehicle_positions,2026-11-26,congestion_level,int64,30916,0,0.0
+vehicle_positions,2026-11-26,stop_id,string,30916,0,0.0
+vehicle_positions,2026-11-26,occupancy_status,int64,30916,0,0.0
+vehicle_positions,2026-11-27,file_date,string,31883,0,0.0
+vehicle_positions,2026-11-27,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",31883,0,0.0
+vehicle_positions,2026-11-27,file_name,string,31883,0,0.0
+vehicle_positions,2026-11-27,trip_id,string,31883,0,0.0
+vehicle_positions,2026-11-27,route_id,string,31883,0,0.0
+vehicle_positions,2026-11-27,direction_id,int64,31883,0,0.0
+vehicle_positions,2026-11-27,start_time,string,31883,0,0.0
+vehicle_positions,2026-11-27,start_date,string,31883,0,0.0
+vehicle_positions,2026-11-27,vehicle_id,string,31883,0,0.0
+vehicle_positions,2026-11-27,vehicle_label,null,31883,31883,1.0
+vehicle_positions,2026-11-27,license_plate,null,31883,31883,1.0
+vehicle_positions,2026-11-27,latitude,double,31883,0,0.0
+vehicle_positions,2026-11-27,longitude,double,31883,0,0.0
+vehicle_positions,2026-11-27,bearing,double,31883,0,0.0
+vehicle_positions,2026-11-27,odometer,null,31883,31883,1.0
+vehicle_positions,2026-11-27,speed,double,31883,0,0.0
+vehicle_positions,2026-11-27,current_stop_sequence,int64,31883,0,0.0
+vehicle_positions,2026-11-27,current_status,int64,31883,0,0.0
+vehicle_positions,2026-11-27,timestamp,"timestamp[ns, tz=Asia/Tokyo]",31883,0,0.0
+vehicle_positions,2026-11-27,congestion_level,int64,31883,0,0.0
+vehicle_positions,2026-11-27,stop_id,string,31883,0,0.0
+vehicle_positions,2026-11-27,occupancy_status,int64,31883,0,0.0
+vehicle_positions,2026-11-28,file_date,string,28907,0,0.0
+vehicle_positions,2026-11-28,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",28907,0,0.0
+vehicle_positions,2026-11-28,file_name,string,28907,0,0.0
+vehicle_positions,2026-11-28,trip_id,string,28907,0,0.0
+vehicle_positions,2026-11-28,route_id,string,28907,0,0.0
+vehicle_positions,2026-11-28,direction_id,int64,28907,0,0.0
+vehicle_positions,2026-11-28,start_time,string,28907,0,0.0
+vehicle_positions,2026-11-28,start_date,string,28907,0,0.0
+vehicle_positions,2026-11-28,vehicle_id,string,28907,0,0.0
+vehicle_positions,2026-11-28,vehicle_label,null,28907,28907,1.0
+vehicle_positions,2026-11-28,license_plate,null,28907,28907,1.0
+vehicle_positions,2026-11-28,latitude,double,28907,0,0.0
+vehicle_positions,2026-11-28,longitude,double,28907,0,0.0
+vehicle_positions,2026-11-28,bearing,double,28907,0,0.0
+vehicle_positions,2026-11-28,odometer,null,28907,28907,1.0
+vehicle_positions,2026-11-28,speed,double,28907,0,0.0
+vehicle_positions,2026-11-28,current_stop_sequence,int64,28907,0,0.0
+vehicle_positions,2026-11-28,current_status,int64,28907,0,0.0
+vehicle_positions,2026-11-28,timestamp,"timestamp[ns, tz=Asia/Tokyo]",28907,0,0.0
+vehicle_positions,2026-11-28,congestion_level,int64,28907,0,0.0
+vehicle_positions,2026-11-28,stop_id,string,28907,0,0.0
+vehicle_positions,2026-11-28,occupancy_status,int64,28907,0,0.0
+vehicle_positions,2026-11-29,file_date,string,28434,0,0.0
+vehicle_positions,2026-11-29,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",28434,0,0.0
+vehicle_positions,2026-11-29,file_name,string,28434,0,0.0
+vehicle_positions,2026-11-29,trip_id,string,28434,0,0.0
+vehicle_positions,2026-11-29,route_id,string,28434,0,0.0
+vehicle_positions,2026-11-29,direction_id,int64,28434,0,0.0
+vehicle_positions,2026-11-29,start_time,string,28434,0,0.0
+vehicle_positions,2026-11-29,start_date,string,28434,0,0.0
+vehicle_positions,2026-11-29,vehicle_id,string,28434,0,0.0
+vehicle_positions,2026-11-29,vehicle_label,null,28434,28434,1.0
+vehicle_positions,2026-11-29,license_plate,null,28434,28434,1.0
+vehicle_positions,2026-11-29,latitude,double,28434,0,0.0
+vehicle_positions,2026-11-29,longitude,double,28434,0,0.0
+vehicle_positions,2026-11-29,bearing,double,28434,0,0.0
+vehicle_positions,2026-11-29,odometer,null,28434,28434,1.0
+vehicle_positions,2026-11-29,speed,double,28434,0,0.0
+vehicle_positions,2026-11-29,current_stop_sequence,int64,28434,0,0.0
+vehicle_positions,2026-11-29,current_status,int64,28434,0,0.0
+vehicle_positions,2026-11-29,timestamp,"timestamp[ns, tz=Asia/Tokyo]",28434,0,0.0
+vehicle_positions,2026-11-29,congestion_level,int64,28434,0,0.0
+vehicle_positions,2026-11-29,stop_id,string,28434,0,0.0
+vehicle_positions,2026-11-29,occupancy_status,int64,28434,0,0.0
+vehicle_positions,2026-11-30,file_date,string,31097,0,0.0
+vehicle_positions,2026-11-30,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",31097,0,0.0
+vehicle_positions,2026-11-30,file_name,string,31097,0,0.0
+vehicle_positions,2026-11-30,trip_id,string,31097,0,0.0
+vehicle_positions,2026-11-30,route_id,string,31097,0,0.0
+vehicle_positions,2026-11-30,direction_id,int64,31097,0,0.0
+vehicle_positions,2026-11-30,start_time,string,31097,0,0.0
+vehicle_positions,2026-11-30,start_date,string,31097,0,0.0
+vehicle_positions,2026-11-30,vehicle_id,string,31097,0,0.0
+vehicle_positions,2026-11-30,vehicle_label,null,31097,31097,1.0
+vehicle_positions,2026-11-30,license_plate,null,31097,31097,1.0
+vehicle_positions,2026-11-30,latitude,double,31097,0,0.0
+vehicle_positions,2026-11-30,longitude,double,31097,0,0.0
+vehicle_positions,2026-11-30,bearing,double,31097,0,0.0
+vehicle_positions,2026-11-30,odometer,null,31097,31097,1.0
+vehicle_positions,2026-11-30,speed,double,31097,0,0.0
+vehicle_positions,2026-11-30,current_stop_sequence,int64,31097,0,0.0
+vehicle_positions,2026-11-30,current_status,int64,31097,0,0.0
+vehicle_positions,2026-11-30,timestamp,"timestamp[ns, tz=Asia/Tokyo]",31097,0,0.0
+vehicle_positions,2026-11-30,congestion_level,int64,31097,0,0.0
+vehicle_positions,2026-11-30,stop_id,string,31097,0,0.0
+vehicle_positions,2026-11-30,occupancy_status,int64,31097,0,0.0
+vehicle_positions,2026-12-01,file_date,string,30695,0,0.0
+vehicle_positions,2026-12-01,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",30695,0,0.0
+vehicle_positions,2026-12-01,file_name,string,30695,0,0.0
+vehicle_positions,2026-12-01,trip_id,string,30695,0,0.0
+vehicle_positions,2026-12-01,route_id,string,30695,0,0.0
+vehicle_positions,2026-12-01,direction_id,int64,30695,0,0.0
+vehicle_positions,2026-12-01,start_time,string,30695,0,0.0
+vehicle_positions,2026-12-01,start_date,string,30695,0,0.0
+vehicle_positions,2026-12-01,vehicle_id,string,30695,0,0.0
+vehicle_positions,2026-12-01,vehicle_label,null,30695,30695,1.0
+vehicle_positions,2026-12-01,license_plate,null,30695,30695,1.0
+vehicle_positions,2026-12-01,latitude,double,30695,0,0.0
+vehicle_positions,2026-12-01,longitude,double,30695,0,0.0
+vehicle_positions,2026-12-01,bearing,double,30695,0,0.0
+vehicle_positions,2026-12-01,odometer,null,30695,30695,1.0
+vehicle_positions,2026-12-01,speed,double,30695,0,0.0
+vehicle_positions,2026-12-01,current_stop_sequence,int64,30695,0,0.0
+vehicle_positions,2026-12-01,current_status,int64,30695,0,0.0
+vehicle_positions,2026-12-01,timestamp,"timestamp[ns, tz=Asia/Tokyo]",30695,0,0.0
+vehicle_positions,2026-12-01,congestion_level,int64,30695,0,0.0
+vehicle_positions,2026-12-01,stop_id,string,30695,0,0.0
+vehicle_positions,2026-12-01,occupancy_status,int64,30695,0,0.0
+vehicle_positions,2026-12-02,file_date,string,5417,0,0.0
+vehicle_positions,2026-12-02,feed_timestamp,"timestamp[ns, tz=Asia/Tokyo]",5417,0,0.0
+vehicle_positions,2026-12-02,file_name,string,5417,0,0.0
+vehicle_positions,2026-12-02,trip_id,string,5417,0,0.0
+vehicle_positions,2026-12-02,route_id,string,5417,0,0.0
+vehicle_positions,2026-12-02,direction_id,int64,5417,0,0.0
+vehicle_positions,2026-12-02,start_time,string,5417,0,0.0
+vehicle_positions,2026-12-02,start_date,string,5417,0,0.0
+vehicle_positions,2026-12-02,vehicle_id,string,5417,0,0.0
+vehicle_positions,2026-12-02,vehicle_label,null,5417,5417,1.0
+vehicle_positions,2026-12-02,license_plate,null,5417,5417,1.0
+vehicle_positions,2026-12-02,latitude,double,5417,0,0.0
+vehicle_positions,2026-12-02,longitude,double,5417,0,0.0
+vehicle_positions,2026-12-02,bearing,double,5417,0,0.0
+vehicle_positions,2026-12-02,odometer,null,5417,5417,1.0
+vehicle_positions,2026-12-02,speed,double,5417,0,0.0
+vehicle_positions,2026-12-02,current_stop_sequence,int64,5417,0,0.0
+vehicle_positions,2026-12-02,current_status,int64,5417,0,0.0
+vehicle_positions,2026-12-02,timestamp,"timestamp[ns, tz=Asia/Tokyo]",5417,0,0.0
+vehicle_positions,2026-12-02,congestion_level,int64,5417,0,0.0
+vehicle_positions,2026-12-02,stop_id,string,5417,0,0.0
+vehicle_positions,2026-12-02,occupancy_status,int64,5417,0,0.0
