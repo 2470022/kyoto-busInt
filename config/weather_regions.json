@@ -1,0 +1,32 @@
+{
+  "central": {
+    "name_ja": "四条河原町・京都駅周辺（市街地）",
+    "latitude": 35.005,
+    "longitude": 135.765,
+    "representative_note": "四条河原町と京都駅の間を代表する暫定中心座標"
+  },
+  "arashiyama": {
+    "name_ja": "嵐山・嵯峨野（西部観光エリア）",
+    "latitude": 35.0152,
+    "longitude": 135.6777,
+    "representative_note": "嵐山駅周辺の代表座標"
+  },
+  "iwakura_kokusai": {
+    "name_ja": "岩倉・国際会館（北部住宅・山麓エリア）",
+    "latitude": 35.063,
+    "longitude": 135.785,
+    "representative_note": "国際会館駅周辺の代表座標"
+  },
+  "yase_ohara": {
+    "name_ja": "八瀬・大原（北東部山間エリア）",
+    "latitude": 35.092,
+    "longitude": 135.809,
+    "representative_note": "八瀬と大原の間を代表する暫定中心座標"
+  },
+  "kibune_kurama": {
+    "name_ja": "貴船・鞍馬（北部山間エリア）",
+    "latitude": 35.116,
+    "longitude": 135.77,
+    "representative_note": "貴船口・鞍馬周辺を代表する暫定中心座標"
+  }
+}
