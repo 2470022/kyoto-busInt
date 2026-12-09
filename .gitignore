@@ -11,6 +11,8 @@ data/raw/
 data/processed/
 data/staging/
 data/analytics/
+data/exports/
+data/external/
 
 # Local environment
 .env
