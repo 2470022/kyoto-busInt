@@ -1,7 +1,7 @@
 rt_date,static_date,reason,status
-2026-10-28,2026-10-31,route_id_mismatch_in_20261028,provisional
-2026-10-29,2026-10-31,route_id_mismatch_in_20261028,provisional
-2026-10-30,2026-10-31,route_id_mismatch_in_20261028,provisional
+2026-10-28,2026-10-28,calendar_coverage_and_trip_id_match,provisional
+2026-10-29,2026-10-28,calendar_coverage_and_trip_id_match,provisional
+2026-10-30,2026-10-28,calendar_coverage_and_trip_id_match,provisional
 2026-10-31,2026-10-31,exact_match,provisional
 2026-11-01,2026-10-31,exact_match,provisional
 2026-11-02,2026-11-02,exact_match,provisional
