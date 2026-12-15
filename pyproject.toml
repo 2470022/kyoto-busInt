@@ -1,13 +1,18 @@
 [project]
 name = "kyoto-busint"
 version = "0.1.0"
-description = "Add your description here"
+description = "Kyoto bus delay prediction and analysis"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "duckdb>=2.0.1",
+    "fastapi>=0.135.0",
+    "joblib>=1.6.0",
+    "pandas>=3.1.2",
     "polars>=2.2.0",
     "pyarrow>=26.0.1",
+    "scikit-learn>=1.10.0",
+    "uvicorn[standard]>=0.41.0",
 ]
 
 [dependency-groups]
