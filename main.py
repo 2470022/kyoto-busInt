@@ -18,7 +18,7 @@ from pydantic import BaseModel, Field
 
 
 ROOT = Path(__file__).resolve().parent
-MODEL_DIR = ROOT / "data/analytics/ml/future_delay_model"
+MODEL_DIR = ROOT / "data/analytics/ml/future_delay_model_lightgbm"
 MODEL_PATH = MODEL_DIR / "future_delay_model.joblib"
 METADATA_PATH = MODEL_DIR / "model_metadata.json"
 GTFS_DIR = ROOT / "data/processed/static_gtfs/current"
@@ -143,7 +143,7 @@ async def lifespan(app: FastAPI):
     if not METADATA_PATH.exists():
         raise FileNotFoundError(f"Model metadata not found: {METADATA_PATH}")
 
-    print("[startup] Loading future delay model...")
+    print("[startup] Loading LightGBM future delay model...")
     app.state.model = joblib.load(MODEL_PATH)
 
     with METADATA_PATH.open("r", encoding="utf-8") as file:
@@ -163,7 +163,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="Kyoto Bus Delay Prediction API",
     description="京都市バスの未来日時における停留所遅延予測API",
-    version="1.0.0",
+    version="1.1.0",
     lifespan=lifespan,
 )
 
@@ -172,6 +172,8 @@ app = FastAPI(
 def root():
     return {
         "name": "Kyoto Bus Delay Prediction API",
+        "version": "1.1.0",
+        "model": "LightGBM",
         "docs": "/docs",
         "health": "/health",
     }
@@ -181,10 +183,12 @@ def root():
 def health():
     model_loaded = hasattr(app.state, "model")
     gtfs_loaded = hasattr(app.state, "gtfs")
+    mappings_loaded = hasattr(app.state, "route_mappings")
     return {
-        "status": "ok" if model_loaded and gtfs_loaded else "initializing",
+        "status": "ok" if model_loaded and gtfs_loaded and mappings_loaded else "initializing",
         "model_loaded": model_loaded,
         "gtfs_loaded": gtfs_loaded,
+        "route_mappings_loaded": mappings_loaded,
     }
 
 
@@ -342,7 +346,7 @@ def predict_future(request: FuturePredictionRequest):
 
     route_info = gtfs["routes"].get(static_route_id, {})
     stop_info = gtfs["stops"].get(stop_id, {})
-    metrics = app.state.metadata.get("metrics", {}).get("random_forest", {})
+    metrics = app.state.metadata.get("metrics", {}).get("lightgbm", {})
 
     return {
         "prediction_type": "future",
