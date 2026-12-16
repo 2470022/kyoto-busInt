@@ -1,0 +1,16 @@
+{
+  "lightgbm": {
+    "mae_seconds": 162.91,
+    "rmse_seconds": 267.91,
+    "within_5_minutes": 0.8456,
+    "within_10_minutes": 0.9546,
+    "mean_error_seconds": 12.73
+  },
+  "historical_median_baseline": {
+    "mae_seconds": 185.01,
+    "rmse_seconds": 319.36,
+    "within_5_minutes": 0.8097,
+    "within_10_minutes": 0.9331,
+    "mean_error_seconds": -10.71
+  }
+}

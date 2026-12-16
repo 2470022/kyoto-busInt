@@ -8,11 +8,22 @@ __pycache__/
 
 # Large datasets (keep out of Git)
 data/raw/
-data/processed/
 data/staging/
-data/analytics/
 data/exports/
 data/external/
+
+# data/processed/ は current/ の Static GTFS だけ許可
+data/processed/*
+!data/processed/static_gtfs/
+data/processed/static_gtfs/*
+!data/processed/static_gtfs/current/
+
+# data/analytics/ は軽量なLightGBMモデルとルート対応データだけ許可（857MBの旧モデルは除外）
+data/analytics/*
+!data/analytics/ml/
+data/analytics/ml/*
+!data/analytics/ml/future_delay_model_lightgbm/
+!data/analytics/ml/vehicle_stop_delay_dataset/
 
 # Local environment
 .env
@@ -21,3 +32,8 @@ data/external/
 
 # IDE
 .vscode/
+# Exclude heavy dataset and legacy joblib model
+data/analytics/ml/vehicle_stop_delay_dataset/
+*.joblib
+*.parquet
+*.parquet

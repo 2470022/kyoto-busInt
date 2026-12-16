@@ -9,17 +9,16 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
-import joblib
-import pandas as pd
+import numpy as np
+import onnxruntime as ort
 import polars as pl
-import uvicorn
 from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel, Field
 
 
 ROOT = Path(__file__).resolve().parent
 MODEL_DIR = ROOT / "data/analytics/ml/future_delay_model_lightgbm"
-MODEL_PATH = MODEL_DIR / "future_delay_model.joblib"
+MODEL_PATH = MODEL_DIR / "future_delay_model.onnx"
 METADATA_PATH = MODEL_DIR / "model_metadata.json"
 GTFS_DIR = ROOT / "data/processed/static_gtfs/current"
 DATASET_PATH = ROOT / "data/analytics/ml/vehicle_stop_delay_dataset/stop_delay_dataset.parquet"
@@ -37,6 +36,13 @@ FEATURE_COLUMNS = [
     "month",
     "is_weekend",
 ]
+
+CATEGORICAL_FEATURES = {
+    "route_id",
+    "static_route_id",
+    "stop_id",
+    "event_type",
+}
 
 
 class FuturePredictionRequest(BaseModel):
@@ -136,15 +142,38 @@ def load_route_mappings() -> dict[str, list[str]]:
     }
 
 
+def build_onnx_input(features: dict[str, Any]) -> dict[str, np.ndarray]:
+    feed = {}
+    for column in FEATURE_COLUMNS:
+        value = features[column]
+        if column in CATEGORICAL_FEATURES:
+            feed[column] = np.asarray([[str(value)]], dtype=object)
+        else:
+            feed[column] = np.asarray([[int(value)]], dtype=np.int64)
+    return feed
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     if not MODEL_PATH.exists():
-        raise FileNotFoundError(f"Trained model not found: {MODEL_PATH}")
+        raise FileNotFoundError(f"ONNX model not found: {MODEL_PATH}")
     if not METADATA_PATH.exists():
         raise FileNotFoundError(f"Model metadata not found: {METADATA_PATH}")
 
-    print("[startup] Loading LightGBM future delay model...")
-    app.state.model = joblib.load(MODEL_PATH)
+    print("[startup] Loading ONNX Runtime model...")
+    session_options = ort.SessionOptions()
+    session_options.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_ALL
+    app.state.session = ort.InferenceSession(
+        str(MODEL_PATH),
+        sess_options=session_options,
+        providers=["CPUExecutionProvider"],
+    )
+    app.state.onnx_input_names = {item.name for item in app.state.session.get_inputs()}
+    app.state.onnx_output_names = [item.name for item in app.state.session.get_outputs()]
+
+    missing_inputs = set(FEATURE_COLUMNS) - app.state.onnx_input_names
+    if missing_inputs:
+        raise RuntimeError(f"ONNX model is missing input features: {sorted(missing_inputs)}")
 
     with METADATA_PATH.open("r", encoding="utf-8") as file:
         app.state.metadata = json.load(file)
@@ -162,8 +191,8 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(
     title="Kyoto Bus Delay Prediction API",
-    description="京都市バスの未来日時における停留所遅延予測API",
-    version="1.1.0",
+    description="京都市バスの未来日時における停留所遅延予測API（ONNX Runtime）",
+    version="1.2.0",
     lifespan=lifespan,
 )
 
@@ -172,8 +201,8 @@ app = FastAPI(
 def root():
     return {
         "name": "Kyoto Bus Delay Prediction API",
-        "version": "1.1.0",
-        "model": "LightGBM",
+        "version": "1.2.0",
+        "model": "LightGBM ONNX",
         "docs": "/docs",
         "health": "/health",
     }
@@ -181,12 +210,14 @@ def root():
 
 @app.get("/health")
 def health():
-    model_loaded = hasattr(app.state, "model")
+    model_loaded = hasattr(app.state, "session")
     gtfs_loaded = hasattr(app.state, "gtfs")
     mappings_loaded = hasattr(app.state, "route_mappings")
     return {
         "status": "ok" if model_loaded and gtfs_loaded and mappings_loaded else "initializing",
         "model_loaded": model_loaded,
+        "model_format": "onnx",
+        "runtime": "onnxruntime",
         "gtfs_loaded": gtfs_loaded,
         "route_mappings_loaded": mappings_loaded,
     }
@@ -199,6 +230,8 @@ def metadata():
 
     return {
         "model_type": app.state.metadata.get("model_type"),
+        "model_format": "onnx",
+        "runtime": "onnxruntime",
         "target": app.state.metadata.get("target"),
         "train_rows": app.state.metadata.get("train_rows"),
         "test_rows": app.state.metadata.get("test_rows"),
@@ -264,8 +297,8 @@ def get_stops(static_route_id: str = Query(..., description="Static GTFS route_i
 
 @app.post("/predict/future")
 def predict_future(request: FuturePredictionRequest):
-    if not hasattr(app.state, "model"):
-        raise HTTPException(status_code=503, detail="Prediction model is not loaded.")
+    if not hasattr(app.state, "session"):
+        raise HTTPException(status_code=503, detail="ONNX prediction model is not loaded.")
 
     if request.event_type not in {"arrival", "departure"}:
         raise HTTPException(
@@ -331,15 +364,15 @@ def predict_future(request: FuturePredictionRequest):
         "is_weekend": int(scheduled_datetime.weekday() >= 5),
     }
 
-    input_frame = pd.DataFrame(
-        [{column: features[column] for column in FEATURE_COLUMNS}],
-        columns=FEATURE_COLUMNS,
-    )
-
     try:
-        predicted_delay = float(app.state.model.predict(input_frame)[0])
+        input_feed = build_onnx_input(features)
+        predicted_values = app.state.session.run(None, input_feed)
+        predicted_delay = float(np.asarray(predicted_values[0]).reshape(-1)[0])
     except Exception as exc:
-        raise HTTPException(status_code=500, detail=f"Model prediction failed: {exc}") from exc
+        raise HTTPException(status_code=500, detail=f"ONNX prediction failed: {exc}") from exc
+
+    if not np.isfinite(predicted_delay):
+        raise HTTPException(status_code=500, detail="ONNX model returned a non-finite prediction.")
 
     predicted_delay_rounded = round(predicted_delay)
     predicted_event_datetime = scheduled_datetime + timedelta(seconds=predicted_delay_rounded)
@@ -373,7 +406,9 @@ def predict_future(request: FuturePredictionRequest):
             "predicted_event_datetime": predicted_event_datetime.isoformat(),
         },
         "model": {
-            "model_type": app.state.metadata.get("model_type"),
+            "model_type": "LightGBMRegressor",
+            "model_format": "onnx",
+            "runtime": "onnxruntime",
             "train_period": {
                 "start": app.state.metadata.get("train_start_date"),
                 "end": app.state.metadata.get("train_end_date"),
@@ -386,6 +421,7 @@ def predict_future(request: FuturePredictionRequest):
 
 
 def main() -> None:
+    import uvicorn
     uvicorn.run("main:app", host="0.0.0.0", port=8000, reload=False)
 
 
