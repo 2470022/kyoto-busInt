@@ -1,0 +1,365 @@
+]633;E;echo "=== GIT STATUS ===";aecb3fe6-79eb-4ada-89e6-3ac85feca192]633;C=== GIT STATUS ===
+ M pyproject.toml
+ M uv.lock
+?? data/analytics/ml/future_delay_model_lightgbm/error_analysis/
+?? data/analytics/ml/future_delay_model_lightgbm/visualizations/
+?? project_snapshot.txt
+?? reports/figures/
+?? scripts/analyze_future_delay_model_errors.py
+?? scripts/generate_presentation_figures.py
+?? scripts/visualize_future_delay_analysis.py
+?? scripts/visualize_project_analysis.py
+
+=== RECENT COMMITS ===
+6e509d9 Switch FastAPI to ONNX Runtime and add LightGBM ONNX model
+6e68117 LightGBM - 未来の移動計画用モデル
+a605025 add: FastAPI
+07fcfb0 RandomForrestRegressor - 未来の移動計画用モデル
+1316723 未結合398件について監査
+0a998ed 遅延データセット作成とStatic GTFS結合監査
+d028144 到着･出発イベント教師ラベル生成
+3b9cd02 車両位置ベースの停留所イベント抽出
+d2dd979 RT遅延･出発時刻の教師ラベル調査
+11c263e Stop mapping and Weather fetching
+f9f9e1c sqlite_export_patch
+9e4542e metrics_patch
+f16c10d latest_stop_state_patch
+126f4d1 stop_observations_patch
+3648d5b calendar_enriched
+8668dcd Normalization & Duplication
+62b5ada 日付対応処理
+3d0d7e1 Initial commit: set up Kyoto bus GTFS analysis project
+
+=== CODE & CONFIG FILES ===
+./PROJECT_IMPLEMENTATION_OVERVIEW.md
+./README.md
+./README_PATCH.md
+./config/weather_regions.json
+./main.py
+./pyproject.toml
+./reports/COMMIT_SUMMARY.md
+./reports/LATEST_STOP_STATE_IMPLEMENTATION.md
+./reports/PROJECT_PROGRESS.md
+./reports/STOP_OBSERVATIONS_IMPLEMENTATION.md
+./reports/figures/presentation_summary.md
+./reports/parquet_audit_report.md
+./scripts/add_historical_stop_mappings.py
+./scripts/analyze_future_delay_model_errors.py
+./scripts/audit_departure_transitions.py
+./scripts/audit_duplicate_provenance.py
+./scripts/audit_duplicate_within_file.py
+./scripts/audit_duplicates.py
+./scripts/audit_gtfs_join.py
+./scripts/audit_gtfs_service_calendar.py
+./scripts/audit_parquet.py
+./scripts/audit_static_matching.py
+./scripts/audit_transition_followup.py
+./scripts/audit_transition_followup_match.py
+./scripts/audit_transition_time_changes.py
+./scripts/audit_translation_details.py
+./scripts/audit_vehicle_positions.py
+./scripts/audit_vehicle_stop_delay_join.py
+./scripts/audit_vehicle_stop_delay_observation_lookup.py
+./scripts/audit_vehicle_stop_delay_unmatched.py
+./scripts/audit_vehicle_stop_distance.py
+./scripts/audit_vehicle_stop_duplicate_boundaries.py
+./scripts/audit_vehicle_stop_event_boundaries.py
+./scripts/audit_vehicle_stop_event_candidates.py
+./scripts/audit_vehicle_stop_event_timestamps.py
+./scripts/audit_vehicle_stop_status_transitions.py
+./scripts/build_calendar_enriched.py
+./scripts/build_deduplicated.py
+./scripts/build_latest_stop_state.py
+./scripts/build_metrics.py
+./scripts/build_normalized.py
+./scripts/build_period_metrics.py
+./scripts/build_stop_observations.py
+./scripts/build_stop_region_mapping.py
+./scripts/build_vehicle_stop_delay_dataset.py
+./scripts/build_vehicle_stop_event_candidates.py
+./scripts/build_vehicle_stop_event_labels.py
+./scripts/build_weather_enriched_observations.py
+./scripts/check_historical_stop_ids.py
+./scripts/check_unmapped_stops.py
+./scripts/export_future_delay_model_onnx.py
+./scripts/export_metrics_sqlite.py
+./scripts/fetch_weather.py
+./scripts/generate_presentation_figures.py
+./scripts/inspect_departure_labels.py
+./scripts/inspect_prediction_data.py
+./scripts/inspect_vehicle_position_schema.py
+./scripts/train_future_delay_model.py
+./scripts/train_future_delay_model_lightgbm.py
+./scripts/visualize_future_delay_analysis.py
+./scripts/visualize_project_analysis.py
+./src/kyoto_bus/__init__.py
+./src/kyoto_bus/transformations/normalize.py
+./src/kyoto_bus/validation/quality.py
+
+=== DATA / MODEL FILES (size) ===
+-rw-r--r-- 1 ruiio ruiio  2.7M Dec  9 10:00 data/analytics/diagnostics/departure_label_candidates.parquet
+-rw-r--r-- 1 ruiio ruiio  3.3K Dec  9 09:39 data/analytics/metrics/period/overall_quality.parquet
+-rw-r--r-- 1 ruiio ruiio  8.0K Dec  9 09:39 data/analytics/metrics/period/route_delay.parquet
+-rw-r--r-- 1 ruiio ruiio   70K Dec  9 09:39 data/analytics/metrics/period/stop_delay.parquet
+-rw-r--r-- 1 ruiio ruiio   16K Dec  9 09:39 data/analytics/metrics/period/timeband_delay.parquet
+-rw-r--r-- 1 ruiio ruiio   370 Dec 15 23:50 data/analytics/ml/future_delay_model/evaluation_metrics.json
+-rw-r--r-- 1 ruiio ruiio  857M Dec 15 23:50 data/analytics/ml/future_delay_model/future_delay_model.joblib
+-rw-r--r-- 1 ruiio ruiio  1.5K Dec 15 23:50 data/analytics/ml/future_delay_model/model_metadata.json
+-rw-r--r-- 1 ruiio ruiio  1.5M Dec 15 23:50 data/analytics/ml/future_delay_model/test_predictions.parquet
+-rw-r--r-- 1 ruiio ruiio   367 Dec 16 00:40 data/analytics/ml/future_delay_model_lightgbm/evaluation_metrics.json
+-rw-r--r-- 1 ruiio ruiio  763K Dec 16 00:40 data/analytics/ml/future_delay_model_lightgbm/future_delay_model.joblib
+-rw-r--r-- 1 ruiio ruiio  1.8M Dec 16 10:05 data/analytics/ml/future_delay_model_lightgbm/future_delay_model.onnx
+-rw-r--r-- 1 ruiio ruiio  2.2K Dec 16 00:40 data/analytics/ml/future_delay_model_lightgbm/model_metadata.json
+-rw-r--r-- 1 ruiio ruiio   782 Dec 16 10:05 data/analytics/ml/future_delay_model_lightgbm/onnx_export_report.json
+-rw-r--r-- 1 ruiio ruiio  1.4M Dec 16 00:40 data/analytics/ml/future_delay_model_lightgbm/test_predictions.parquet
+-rw-r--r-- 1 ruiio ruiio  4.0K Dec 10 00:04 data/analytics/ml/label_audit/daily_summary.parquet
+-rw-r--r-- 1 ruiio ruiio  3.7M Dec 10 00:04 data/analytics/ml/label_audit/departure_transition_candidates.parquet
+-rw-r--r-- 1 ruiio ruiio  4.1M Dec 10 00:26 data/analytics/ml/label_audit/transition_diagnostics.parquet
+-rw-r--r-- 1 ruiio ruiio  456K Dec 10 00:30 data/analytics/ml/label_audit/transition_followup.parquet
+-rw-r--r-- 1 ruiio ruiio  576K Dec 10 00:33 data/analytics/ml/label_audit/transition_followup_match.parquet
+-rw-r--r-- 1 ruiio ruiio  670K Dec 10 00:44 data/analytics/ml/label_audit/transition_time_changes.parquet
+-rw-r--r-- 1 ruiio ruiio  8.7M Dec 15 21:41 data/analytics/ml/vehicle_stop_boundary_audit/boundary_candidates.parquet
+-rw-r--r-- 1 ruiio ruiio  9.1M Dec 15 21:43 data/analytics/ml/vehicle_stop_boundary_audit/boundary_timestamp_audit.parquet
+-rw-r--r-- 1 ruiio ruiio   17K Dec 15 22:02 data/analytics/ml/vehicle_stop_boundary_audit/duplicate_boundary_groups.parquet
+-rw-r--r-- 1 ruiio ruiio  9.1K Dec 15 21:43 data/analytics/ml/vehicle_stop_boundary_audit/duplicate_boundary_keys.parquet
+-rw-r--r-- 1 ruiio ruiio   47K Dec 15 22:02 data/analytics/ml/vehicle_stop_boundary_audit/duplicate_boundary_rows.parquet
+-rw-r--r-- 1 ruiio ruiio  7.0M Dec 15 22:29 data/analytics/ml/vehicle_stop_delay_dataset/stop_delay_dataset.parquet
+-rw-r--r-- 1 ruiio ruiio  5.4K Dec 15 22:29 data/analytics/ml/vehicle_stop_delay_dataset/stop_delay_dataset_summary.parquet
+-rw-r--r-- 1 ruiio ruiio  5.1M Dec 15 22:29 data/analytics/ml/vehicle_stop_delay_dataset/stop_delay_join_audit.parquet
+-rw-r--r-- 1 ruiio ruiio  1.9K Dec 15 22:24 data/analytics/ml/vehicle_stop_delay_dataset/stop_delay_join_key_audit.parquet
+-rw-r--r-- 1 ruiio ruiio  1.7K Dec 15 22:29 data/analytics/ml/vehicle_stop_delay_dataset/stop_delay_schedule_conflicts.parquet
+-rw-r--r-- 1 ruiio ruiio   530 Dec 15 22:24 data/analytics/ml/vehicle_stop_delay_dataset/stop_delay_unmatched_trip_instances.parquet
+-rw-r--r-- 1 ruiio ruiio  5.5K Dec 15 22:36 data/analytics/ml/vehicle_stop_delay_unmatched_audit/unmatched_group_summary.parquet
+-rw-r--r-- 1 ruiio ruiio  1.5K Dec 15 22:36 data/analytics/ml/vehicle_stop_delay_unmatched_audit/unmatched_null_summary.parquet
+-rw-r--r-- 1 ruiio ruiio   23K Dec 15 22:36 data/analytics/ml/vehicle_stop_delay_unmatched_audit/unmatched_rows.parquet
+-rw-r--r-- 1 ruiio ruiio  5.9K Dec 15 22:36 data/analytics/ml/vehicle_stop_delay_unmatched_audit/unmatched_samples.parquet
+-rw-r--r-- 1 ruiio ruiio  4.2K Dec 15 21:34 data/analytics/ml/vehicle_stop_event_audit/daily_summary.parquet
+-rw-r--r-- 1 ruiio ruiio  1.5K Dec 15 21:34 data/analytics/ml/vehicle_stop_event_audit/duration_distribution.parquet
+-rw-r--r-- 1 ruiio ruiio  1.6K Dec 15 21:34 data/analytics/ml/vehicle_stop_event_audit/observation_count_distribution.parquet
+-rw-r--r-- 1 ruiio ruiio  365K Dec 15 22:05 data/analytics/ml/vehicle_stop_event_labels/auxiliary_departure_labels.parquet
+-rw-r--r-- 1 ruiio ruiio  9.6M Dec 15 22:05 data/analytics/ml/vehicle_stop_event_labels/event_label_audit.parquet
+-rw-r--r-- 1 ruiio ruiio  9.0M Dec 15 22:05 data/analytics/ml/vehicle_stop_event_labels/event_labels.parquet
+-rw-r--r-- 1 ruiio ruiio  386K Dec 15 22:05 data/analytics/ml/vehicle_stop_event_labels/rejected_event_labels.parquet
+-rw-r--r-- 1 ruiio ruiio  2.7K Dec 15 21:37 data/analytics/ml/vehicle_stop_status_audit/daily_summary.parquet
+-rw-r--r-- 1 ruiio ruiio  2.5K Dec 15 21:37 data/analytics/ml/vehicle_stop_status_audit/overall_summary.parquet
+-rw-r--r-- 1 ruiio ruiio   29M Dec 15 21:37 data/analytics/ml/vehicle_stop_status_audit/transitions.parquet
+-rw-r--r-- 1 ruiio ruiio  338K Dec 18 17:42 data/analytics/project_visualizations/01_collection_counts.png
+-rw-r--r-- 1 ruiio ruiio  105K Dec 18 17:42 data/analytics/project_visualizations/02_delay_distribution.png
+-rw-r--r-- 1 ruiio ruiio  192K Dec 18 17:42 data/analytics/project_visualizations/03_route_delay.png
+-rw-r--r-- 1 ruiio ruiio  238K Dec 18 17:42 data/analytics/project_visualizations/04_hourly_delay.png
+-rw-r--r-- 1 ruiio ruiio   99K Dec 18 17:42 data/analytics/project_visualizations/05_event_quality.png
+-rw-r--r-- 1 ruiio ruiio   86K Dec 18 17:42 data/analytics/project_visualizations/06_event_exclusion_reasons.png
+-rw-r--r-- 1 ruiio ruiio  102K Dec 18 17:42 data/analytics/project_visualizations/07_event_interval_distribution.png
+-rw-r--r-- 1 ruiio ruiio  2.6K Dec 18 17:42 data/analytics/project_visualizations/collection_counts.csv
+-rw-r--r-- 1 ruiio ruiio   347 Dec 18 17:42 data/analytics/project_visualizations/delay_distribution_summary.csv
+-rw-r--r-- 1 ruiio ruiio   106 Dec 18 17:42 data/analytics/project_visualizations/event_exclusion_reasons.csv
+-rw-r--r-- 1 ruiio ruiio   127 Dec 18 17:42 data/analytics/project_visualizations/event_interval_summary.csv
+-rw-r--r-- 1 ruiio ruiio   142 Dec 18 17:42 data/analytics/project_visualizations/event_quality_summary.csv
+-rw-r--r-- 1 ruiio ruiio   767 Dec 18 17:42 data/analytics/project_visualizations/hourly_delay_summary.csv
+-rw-r--r-- 1 ruiio ruiio   882 Dec 18 17:42 data/analytics/project_visualizations/route_delay_summary.csv
+-rw-r--r-- 1 ruiio ruiio   22K Dec  9 11:50 data/analytics/weather/stop_region_mapping.parquet
+-rw-r--r-- 1 ruiio ruiio   22K Dec  9 11:50 data/analytics/weather/stop_region_mapping.parquet.bak
+-rw-r--r-- 1 ruiio ruiio  8.4M Dec  9 09:41 data/exports/kyoto_bus_metrics.sqlite3
+-rw-r--r-- 1 ruiio ruiio  1.8K Dec  8 23:15 data/metadata/static_assignment.csv
+-rw-r--r-- 1 ruiio ruiio   198 Nov 30 03:20 data/processed/static_gtfs/current/agency.txt
+-rw-r--r-- 1 ruiio ruiio   509 Nov 30 03:20 data/processed/static_gtfs/current/calendar.txt
+-rw-r--r-- 1 ruiio ruiio  5.2K Nov 30 03:20 data/processed/static_gtfs/current/calendar_dates.txt
+-rw-r--r-- 1 ruiio ruiio  1.6K Nov 30 03:20 data/processed/static_gtfs/current/fare_attributes.txt
+-rw-r--r-- 1 ruiio ruiio  790K Nov 30 03:20 data/processed/static_gtfs/current/fare_rules.txt
+-rw-r--r-- 1 ruiio ruiio   171 Nov 30 03:20 data/processed/static_gtfs/current/feed_info.txt
+-rw-r--r-- 1 ruiio ruiio    95 Nov 30 03:20 data/processed/static_gtfs/current/office_jp.txt
+-rw-r--r-- 1 ruiio ruiio   18K Nov 30 03:20 data/processed/static_gtfs/current/pattern_jp.txt
+-rw-r--r-- 1 ruiio ruiio  9.2K Nov 30 03:20 data/processed/static_gtfs/current/routes.txt
+-rw-r--r-- 1 ruiio ruiio    76 Nov 30 03:20 data/processed/static_gtfs/current/shapes.txt
+-rw-r--r-- 1 ruiio ruiio   10M Nov 30 03:20 data/processed/static_gtfs/current/stop_times.txt
+-rw-r--r-- 1 ruiio ruiio   41K Nov 30 03:20 data/processed/static_gtfs/current/stops.txt
+-rw-r--r-- 1 ruiio ruiio  478K Nov 30 03:20 data/processed/static_gtfs/current/translations.txt
+-rw-r--r-- 1 ruiio ruiio  569K Nov 30 03:20 data/processed/static_gtfs/current/trips.txt
+-rw-r--r-- 1 ruiio ruiio  3.4M Dec  2 10:26 data/processed/trip_updates/date=2026-10-28/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.6M Dec  2 10:26 data/processed/trip_updates/date=2026-10-29/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.7M Dec  2 10:26 data/processed/trip_updates/date=2026-10-30/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.5M Dec  2 10:26 data/processed/trip_updates/date=2026-10-31/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.6M Dec  2 10:26 data/processed/trip_updates/date=2026-11-01/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.4M Dec  2 10:26 data/processed/trip_updates/date=2026-11-02/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.7M Dec  2 10:26 data/processed/trip_updates/date=2026-11-03/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.6M Dec  2 10:26 data/processed/trip_updates/date=2026-11-04/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.1M Dec  2 10:26 data/processed/trip_updates/date=2026-11-05/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.7M Dec  2 10:26 data/processed/trip_updates/date=2026-11-06/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.5M Dec  2 10:26 data/processed/trip_updates/date=2026-11-07/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.3M Dec  2 10:26 data/processed/trip_updates/date=2026-11-08/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.6M Dec  2 10:26 data/processed/trip_updates/date=2026-11-09/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.6M Dec  2 10:26 data/processed/trip_updates/date=2026-11-10/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.6M Dec  2 10:26 data/processed/trip_updates/date=2026-11-11/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.6M Dec  2 10:26 data/processed/trip_updates/date=2026-11-12/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.8M Dec  2 10:26 data/processed/trip_updates/date=2026-11-13/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.6M Dec  2 10:26 data/processed/trip_updates/date=2026-11-14/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.5M Dec  2 10:26 data/processed/trip_updates/date=2026-11-15/data.parquet
+-rw-r--r-- 1 ruiio ruiio  3.8M Dec  2 10:26 data/processed/trip_updates/date=2026-11-16/data.parquet
+-rw-r--r-- 1 ruiio ruiio  4.0M Dec  2 10:26 data/processed/trip_updates/date=2026-11-17/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-18/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.8M Dec  2 10:26 data/processed/trip_updates/date=2026-11-18/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-19/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.9M Dec  2 10:26 data/processed/trip_updates/date=2026-11-19/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-20/_DONE
+-rw-r--r-- 1 ruiio ruiio  4.0M Dec  2 10:26 data/processed/trip_updates/date=2026-11-20/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-21/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.8M Dec  2 10:26 data/processed/trip_updates/date=2026-11-21/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-22/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.8M Dec  2 10:26 data/processed/trip_updates/date=2026-11-22/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-23/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.7M Dec  2 10:26 data/processed/trip_updates/date=2026-11-23/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-24/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.9M Dec  2 10:26 data/processed/trip_updates/date=2026-11-24/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-25/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.9M Dec  2 10:26 data/processed/trip_updates/date=2026-11-25/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-26/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.9M Dec  2 10:26 data/processed/trip_updates/date=2026-11-26/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-27/_DONE
+-rw-r--r-- 1 ruiio ruiio  4.0M Dec  2 10:26 data/processed/trip_updates/date=2026-11-27/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-28/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.7M Dec  2 10:26 data/processed/trip_updates/date=2026-11-28/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-29/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.7M Dec  2 10:26 data/processed/trip_updates/date=2026-11-29/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-11-30/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.8M Dec  2 10:26 data/processed/trip_updates/date=2026-11-30/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-12-01/_DONE
+-rw-r--r-- 1 ruiio ruiio  3.9M Dec  2 10:26 data/processed/trip_updates/date=2026-12-01/data.parquet
+-rw-r--r-- 1 ruiio ruiio     2 Dec  2 10:26 data/processed/trip_updates/date=2026-12-02/_DONE
+-rw-r--r-- 1 ruiio ruiio  702K Dec  2 10:26 data/processed/trip_updates/date=2026-12-02/data.parquet
+-rw-r--r-- 1 ruiio ruiio  611K Dec  2 10:26 data/processed/vehicle_positions/date=2026-10-28/data.parquet
+-rw-r--r-- 1 ruiio ruiio  620K Dec  2 10:26 data/processed/vehicle_positions/date=2026-10-29/data.parquet
+-rw-r--r-- 1 ruiio ruiio  636K Dec  2 10:26 data/processed/vehicle_positions/date=2026-10-30/data.parquet
+-rw-r--r-- 1 ruiio ruiio  598K Dec  2 10:26 data/processed/vehicle_positions/date=2026-10-31/data.parquet
+-rw-r--r-- 1 ruiio ruiio  617K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-01/data.parquet
+-rw-r--r-- 1 ruiio ruiio  574K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-02/data.parquet
+-rw-r--r-- 1 ruiio ruiio  615K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-03/data.parquet
+-rw-r--r-- 1 ruiio ruiio  602K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-04/data.parquet
+-rw-r--r-- 1 ruiio ruiio  560K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-05/data.parquet
+-rw-r--r-- 1 ruiio ruiio  642K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-06/data.parquet
+-rw-r--r-- 1 ruiio ruiio  532K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-07/data.parquet
+-rw-r--r-- 1 ruiio ruiio  517K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-08/data.parquet
+-rw-r--r-- 1 ruiio ruiio  579K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-09/data.parquet
+-rw-r--r-- 1 ruiio ruiio  581K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-10/data.parquet
+-rw-r--r-- 1 ruiio ruiio  578K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-11/data.parquet
+-rw-r--r-- 1 ruiio ruiio  577K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-12/data.parquet
+-rw-r--r-- 1 ruiio ruiio  686K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-13/data.parquet
+-rw-r--r-- 1 ruiio ruiio  627K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-14/data.parquet
+-rw-r--r-- 1 ruiio ruiio  592K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-15/data.parquet
+-rw-r--r-- 1 ruiio ruiio  639K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-16/data.parquet
+-rw-r--r-- 1 ruiio ruiio  708K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-17/data.parquet
+-rw-r--r-- 1 ruiio ruiio  679K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-18/data.parquet
+-rw-r--r-- 1 ruiio ruiio  693K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-19/data.parquet
+-rw-r--r-- 1 ruiio ruiio  713K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-20/data.parquet
+-rw-r--r-- 1 ruiio ruiio  668K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-21/data.parquet
+-rw-r--r-- 1 ruiio ruiio  684K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-22/data.parquet
+-rw-r--r-- 1 ruiio ruiio  643K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-23/data.parquet
+-rw-r--r-- 1 ruiio ruiio  688K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-24/data.parquet
+-rw-r--r-- 1 ruiio ruiio  687K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-25/data.parquet
+-rw-r--r-- 1 ruiio ruiio  685K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-26/data.parquet
+-rw-r--r-- 1 ruiio ruiio  711K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-27/data.parquet
+-rw-r--r-- 1 ruiio ruiio  645K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-28/data.parquet
+-rw-r--r-- 1 ruiio ruiio  643K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-29/data.parquet
+-rw-r--r-- 1 ruiio ruiio  695K Dec  2 10:26 data/processed/vehicle_positions/date=2026-11-30/data.parquet
+-rw-r--r-- 1 ruiio ruiio  689K Dec  2 10:26 data/processed/vehicle_positions/date=2026-12-01/data.parquet
+-rw-r--r-- 1 ruiio ruiio  136K Dec  2 10:26 data/processed/vehicle_positions/date=2026-12-02/data.parquet
+-rw-r--r-- 1 ruiio ruiio  1.2M Dec  8 01:06 data/raw/static_gtfs/KyotoBus_static_20261022_000000.zip
+-rw-r--r-- 1 ruiio ruiio  1.2M Dec  7 22:35 data/raw/static_gtfs/KyotoBus_static_20261028_110904.zip
+-rw-r--r-- 1 ruiio ruiio  881K Dec  7 22:35 data/raw/static_gtfs/KyotoBus_static_20261031_002324.zip
+-rw-r--r-- 1 ruiio ruiio  985K Dec  7 22:35 data/raw/static_gtfs/KyotoBus_static_20261102_002323.zip
+-rw-r--r-- 1 ruiio ruiio  893K Dec  7 22:35 data/raw/static_gtfs/KyotoBus_static_20261107_002324.zip
+-rw-r--r-- 1 ruiio ruiio 1002K Dec  7 22:35 data/raw/static_gtfs/KyotoBus_static_20261109_002324.zip
+-rw-r--r-- 1 ruiio ruiio 1003K Dec  7 22:35 data/raw/static_gtfs/KyotoBus_static_20261114_002324.zip
+-rw-r--r-- 1 ruiio ruiio 1007K Dec  7 22:35 data/raw/static_gtfs/KyotoBus_static_20261121_002325.zip
+-rw-r--r-- 1 ruiio ruiio 1004K Dec  7 22:35 data/raw/static_gtfs/KyotoBus_static_20261125_002324.zip
+-rw-r--r-- 1 ruiio ruiio  995K Dec  7 22:35 data/raw/static_gtfs/KyotoBus_static_20261130_002326.zip
+-rw-r--r-- 1 ruiio ruiio  994K Dec  7 22:35 data/raw/static_gtfs/KyotoBus_static_20261201_002324.zip
+
+=== METADATA (LightGBM) ===
+{
+  "model_type": "LightGBMRegressor",
+  "target": "delay_seconds",
+  "input_dataset": "/home/ruiio/univ/kyoto-busInt/data/analytics/ml/vehicle_stop_delay_dataset/stop_delay_dataset.parquet",
+  "feature_columns": [
+    "route_id",
+    "static_route_id",
+    "stop_id",
+    "event_type",
+    "stop_sequence_int",
+    "weekday",
+    "hour",
+    "minute",
+    "month",
+    "is_weekend"
+  ],
+  "categorical_features": [
+    "route_id",
+    "static_route_id",
+    "stop_id",
+    "event_type"
+  ],
+  "numeric_features": [
+    "stop_sequence_int",
+    "weekday",
+    "hour",
+    "minute",
+    "month",
+    "is_weekend"
+  ],
+  "train_rows": 149117,
+  "test_rows": 48743,
+  "train_start_date": "2026-10-28",
+  "train_end_date": "2026-11-24",
+  "test_start_date": "2026-11-25",
+  "test_end_date": "2026-12-02",
+  "parameters": {
+    "n_estimators": 800,
+    "learning_rate": 0.03,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "min_child_samples": 30,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "random_state": 42
+  },
+  "serialization": {
+    "format": "joblib",
+    "compression": 3,
+    "model_size_bytes": 780367,
+    "model_size_mb": 0.744
+  },
+  "runtime": {
+    "training_seconds": 4.001,
+    "test_prediction_seconds": 0.537,
+    "test_prediction_rows_per_second": 90800.08
+  },
+  "metrics": {
+    "lightgbm": {
+      "mae_seconds": 162.91,
+      "rmse_seconds": 267.91,
+      "within_5_minutes": 0.8456,
+      "within_10_minutes": 0.9546,
+      "mean_error_seconds": 12.73
+    },
+    "historical_median_baseline": {
+      "mae_seconds": 185.01,
+      "rmse_seconds": 319.36,
+      "within_5_minutes": 0.8097,
+      "within_10_minutes": 0.9331,
+      "mean_error_seconds": -10.71
+    }
+  },
+  "software_versions": {
+    "lightgbm": "4.7.0",
+    "scikit_learn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  },
+  "limitations": [
+    "Historical data covers a limited date range.",
+    "No actual future weather or real-time vehicle positions are used.",
+    "Predictions for unseen routes or stops rely on OneHotEncoder unknown-category handling.",
+    "The model predicts stop-event delay in seconds, not a calibrated prediction interval."
+  ]
+}
