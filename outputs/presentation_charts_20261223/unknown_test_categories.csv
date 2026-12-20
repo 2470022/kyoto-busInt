@@ -1,0 +1,11 @@
+﻿feature,unknown_test_rows,unknown_test_ratio,unknown_unique_values,unknown_values_sample
+route_id,0,0.0,0,
+static_route_id,0,0.0,0,
+stop_id,12,0.00017571604287471446,4,6040_2 | 96_1 | 97_1 | 6192_1
+event_type,0,0.0,0,
+stop_sequence_int,0,0.0,0,
+weekday,0,0.0,0,
+hour,0,0.0,0,
+minute,0,0.0,0,
+month,0,0.0,0,
+is_weekend,0,0.0,0,
