@@ -1,2 +1,0 @@
-sample_count,underprediction_over_10m,overprediction_over_10m,within_1m,within_3m,within_5m,within_10m,minimum_error_seconds,maximum_error_seconds
-48743,1359,854,18207,35066,41216,46530,-1894.3036973218502,4185.567490463605

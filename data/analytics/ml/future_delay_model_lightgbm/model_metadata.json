@@ -1,7 +1,7 @@
 {
   "model_type": "LightGBMRegressor",
   "target": "delay_seconds",
-  "input_dataset": "/home/ruiio/univ/kyoto-busInt/data/analytics/ml/vehicle_stop_delay_dataset/stop_delay_dataset.parquet",
+  "input_dataset": "data/analytics/ml/vehicle_stop_delay_dataset/stop_delay_dataset.parquet",
   "feature_columns": [
     "route_id",
     "static_route_id",
@@ -28,12 +28,12 @@
     "month",
     "is_weekend"
   ],
-  "train_rows": 149117,
-  "test_rows": 48743,
+  "train_rows": 236115,
+  "test_rows": 68292,
   "train_start_date": "2026-10-28",
-  "train_end_date": "2026-11-24",
-  "test_start_date": "2026-11-25",
-  "test_end_date": "2026-12-02",
+  "train_end_date": "2026-12-07",
+  "test_start_date": "2026-12-08",
+  "test_end_date": "2026-12-18",
   "parameters": {
     "n_estimators": 800,
     "learning_rate": 0.03,
@@ -49,28 +49,28 @@
   "serialization": {
     "format": "joblib",
     "compression": 3,
-    "model_size_bytes": 780367,
-    "model_size_mb": 0.744
+    "model_size_bytes": 787197,
+    "model_size_mb": 0.751
   },
   "runtime": {
-    "training_seconds": 4.001,
-    "test_prediction_seconds": 0.537,
-    "test_prediction_rows_per_second": 90800.08
+    "training_seconds": 5.461,
+    "test_prediction_seconds": 0.734,
+    "test_prediction_rows_per_second": 93085.46
   },
   "metrics": {
     "lightgbm": {
-      "mae_seconds": 162.91,
-      "rmse_seconds": 267.91,
-      "within_5_minutes": 0.8456,
-      "within_10_minutes": 0.9546,
-      "mean_error_seconds": 12.73
+      "mae_seconds": 127.32,
+      "rmse_seconds": 199.81,
+      "within_5_minutes": 0.8932,
+      "within_10_minutes": 0.9836,
+      "mean_error_seconds": 22.54
     },
     "historical_median_baseline": {
-      "mae_seconds": 185.01,
-      "rmse_seconds": 319.36,
-      "within_5_minutes": 0.8097,
-      "within_10_minutes": 0.9331,
-      "mean_error_seconds": -10.71
+      "mae_seconds": 147.7,
+      "rmse_seconds": 255.79,
+      "within_5_minutes": 0.8581,
+      "within_10_minutes": 0.9596,
+      "mean_error_seconds": 26.44
     }
   },
   "software_versions": {

@@ -1,12 +1,12 @@
 {
   "onnx_file": "/home/ruiio/univ/kyoto-busInt/data/analytics/ml/future_delay_model_lightgbm/future_delay_model.onnx",
-  "onnx_size_bytes": 1875680,
-  "onnx_size_mb": 1.7888,
-  "conversion_seconds": 1.5637,
+  "onnx_size_bytes": 1875607,
+  "onnx_size_mb": 1.7887,
+  "conversion_seconds": 1.533,
   "validation_rows": 2000,
-  "max_abs_prediction_difference_seconds": 0.00012636913504593394,
-  "mean_abs_prediction_difference_seconds": 1.9496937138372896e-05,
-  "onnx_inference_seconds": 0.0776,
+  "max_abs_prediction_difference_seconds": 0.00010375337319601385,
+  "mean_abs_prediction_difference_seconds": 1.8009732901913647e-05,
+  "onnx_inference_seconds": 0.052,
   "opset": 17,
   "onnx_inputs": [
     "route_id",
